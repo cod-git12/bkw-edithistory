@@ -1,5 +1,25 @@
 [
   {
+    "id": "f035d13387",
+    "title": "コード/API関数/setWalkThroughRect",
+    "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FsetWalkThroughRect",
+    "timestamp": "2026/11/30 12:12:33",
+    "diff": "- &aname(desc){Desc:};\n+ &aname(setWalkThroughRect_desc){Desc:};\n- &aname(args){Args:};\n+ &aname(setWalkThroughRect_args){Args:};\n- &aname(ex1){Example:};\n+ &aname(setWalkThroughRect_ex1){Example:};\n- &aname(ex2){Example2:};\n+ &aname(setWalkThroughRect_ex2){Example2:};\n- &aname(ts){Ts:};\n+ &aname(setWalkThroughRect_ts){Ts:};",
+    "isComment": false,
+    "_displayTitle": "コード/API関数/setWalkThroughRect",
+    "_isComment": false
+  },
+  {
+    "id": "36cd740b54",
+    "title": "コード/API関数/getLifeformScale",
+    "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FgetLifeformScale",
+    "timestamp": "2026/11/30 12:13:04",
+    "diff": "- &aname(desc){Desc:};\n+ &aname(getLifeformScale_desc){Desc:};\n- &aname(args){Args:};\n+ &aname(getLifeformScale_args){Args:};\n- &aname(ex1){Example:};\n+ &aname(getLifeformScale_ex1){Example:};\n- &aname(ts){Ts:};\n+ &aname(getLifeformScale_ts){Ts:};",
+    "isComment": false,
+    "_displayTitle": "コード/API関数/getLifeformScale",
+    "_isComment": false
+  },
+  {
     "id": "6b31027fc3",
     "title": "コード/API関数/setPosition",
     "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FsetPosition",
