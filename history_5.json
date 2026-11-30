@@ -1,5 +1,15 @@
 [
   {
+    "id": "b58b2f406a",
+    "title": "コード/API関数/setWalkThroughType",
+    "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FsetWalkThroughType",
+    "timestamp": "2026/11/30 20:05:34",
+    "diff": "+ &aname(ts){Ts:};\n+ #fold(日本語版 ここをクリックして表示,open){{{{\n+ #code_x{{{\n+ export interface GameApi {\n+ /**\n+ * 指定した種類のブロックをプレイヤーが通り抜けられるように設定する\n+ * 通常は固体で通り抜けられないブロックを通り抜ける時、内部にいる間わずかな視覚的な不具合が発生する\n+ *\n+ * 通り抜けられないブロック(このAPIで指定したものも含む)の中にいて、かつ上にスペースがある場合、そのブロックの上に押し上げられる\n+ * この設定を解除(通り抜け不可に)して押し上げられることを防ぐには、設定解除前にブロックの破壊を\n+ *\n+ * @param playerId - 設定対象のプレイヤー\n+ * @param blockName - ブロックの名前\n+ * @param disable - trueで設定を解除し,通常に戻す(通常が通り抜け可能の場合,通り抜け可能のまま)　通り抜け可能にする場合は指定の必要なし\n+ * @example\n+ * // 草ブロックをすり抜け可能にする\n+ * api.setWalkThroughType(myId,\"Grass Block\");\n+ *\n+ * //草ブロックを通常通りすり抜け不可に戻す\n+ * api.setWalkThroughType(myId,\"Grass Block\",true);\n+ */\n+ setWalkThroughType(playerId: PlayerId, blockName: BlockName, disable?: boolean): void\n+ }\n+ export type EntityId = string\n+ export type LifeformId = EntityId\n+ export type PlayerId = LifeformId\n+ export type BlockName = string\n+ }}}\n+ }}}}\n+ #fold(原文 ここをクリックして表示){{{{\n+ #code_x{{{\n+ /**\n+ * Allow a player to walk through a type of block. For blocks that are normally solid and not seethrough, the player will experience slight visual glitches while inside the block.\n+ *\n+ * A player standing inside a block that turns solid for them is lifted onto it if there is room above. To let them stay where they are, remove the block before making its type solid again.\n+ *\n+ * @param playerId\n+ * @param blockName\n+ * @param disable If you've enabled a player to walk through a block and want to make the block solid for them again, pass this with true. Otherwise you only need to pass playerId and blockName\n+ */\n+ setWalkThroughType(playerId: PlayerId, blockName: BlockName, disable?: boolean): void\n+ }}}\n+ }}}}",
+    "isComment": false,
+    "_displayTitle": "コード/API関数/setWalkThroughType",
+    "_isComment": false
+  },
+  {
     "id": "69b33c3ba6",
     "title": "コード/API関数/getPosition",
     "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FgetPosition",
