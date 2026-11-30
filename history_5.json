@@ -1,5 +1,15 @@
 [
   {
+    "id": "1eb4f57373",
+    "title": "Store",
+    "url": "https://bloxd.wikiru.jp/?Store",
+    "timestamp": "2026/11/30 14:09:14",
+    "diff": "+ &nbsp;\n+ #cssbox(\"width:auto; padding:5px 20px 0px 20px; background-color:#ddeeff; border-radius:20px;\"){{\n+ #flex_container(space-around){{{\n+ #flex_box{{\n+ &fa(5x,color=#ffcc00){fas fa-zap};\n+ }}\n+ #flex_box(470){{\n+ CENTER:&size(23){''スーパーランク''};\n+ #hr\n+ CENTER:スーパーランク（英：Super Rank）とは、Bloxdの課金要素である。\n+ }}\n+ }}}\n+ }}",
+    "isComment": false,
+    "_displayTitle": "Store",
+    "_isComment": false
+  },
+  {
     "id": "91930474c8",
     "title": "Store",
     "url": "https://bloxd.wikiru.jp/?Store",
