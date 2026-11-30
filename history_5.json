@@ -1,5 +1,15 @@
 [
   {
+    "id": "435d651f3c",
+    "title": "コード/API関数/getLifeformScale",
+    "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FgetLifeformScale",
+    "timestamp": "2026/11/30 19:56:56",
+    "diff": "+ &aname(ts){Ts:};\n+ #fold(日本語版 ここをクリックして表示,open){{{{\n+ #code_x{{{\n+ export interface GameApi {\n+ /**\n+ * 生命体の大きさを取得\n+ * @param lifeformId - 取得対象の生命体ID\n+ * @example\n+ * // コードブロック実行者の大きさを取得\n+ * api.getLifeformScale(myId);\n+ */\n+ getLifeformScale(lifeformId: LifeformId): number\n+ }\n+ export type EntityId = string\n+ export type LifeformId = EntityId\n+ }}}\n+ }}}}\n+ #fold(原文 ここをクリックして表示){{{{\n+ #code_x{{{\n+ export interface GameApi { //=api\n+ /**\n+ * Get the scale of a lifeform.\n+ * @param lifeformId\n+ */\n+ getLifeformScale(lifeformId: LifeformId): number\n+ }\n+ export type EntityId = string\n+ export type LifeformId = EntityId\n+ }}}\n+ }}}}",
+    "isComment": false,
+    "_displayTitle": "コード/API関数/getLifeformScale",
+    "_isComment": false
+  },
+  {
     "id": "d0a7e4e652",
     "title": "メニューコメント！",
     "url": "https://bloxd.wikiru.jp/?%E3%83%A1%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B3%E3%83%A1%E3%83%B3%E3%83%88%EF%BC%81",
