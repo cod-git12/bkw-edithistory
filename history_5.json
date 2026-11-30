@@ -1,5 +1,55 @@
 [
   {
+    "id": "9db21adcb5",
+    "title": "コード/API関数/getLifeformScale",
+    "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FgetLifeformScale",
+    "timestamp": "2026/11/30 20:10:40",
+    "diff": "- &aname(ts){Ts:};\n- #fold(日本語版 ここをクリックして表示,open){{{{\n- #code_x{{{\n- export interface GameApi {\n- /**\n- * 生命体の大きさを取得\n- * @param lifeformId - 取得対象の生命体ID\n- * @example\n- * // コードブロック実行者の大きさを取得\n- * api.getLifeformScale(myId);\n- */\n- getLifeformScale(lifeformId: LifeformId): number\n- }\n- export type EntityId = string\n- export type LifeformId = EntityId\n- }}}\n- }}}}\n- #fold(原文 ここをクリックして表示){{{{\n- #code_x{{{\n- export interface GameApi { //=api\n- /**\n- * Get the scale of a lifeform.\n- * @param lifeformId\n- */\n- getLifeformScale(lifeformId: LifeformId): number\n- }\n- export type EntityId = string\n- export type LifeformId = EntityId\n- }}}\n- }}}}",
+    "isComment": false,
+    "_displayTitle": "コード/API関数/getLifeformScale",
+    "_isComment": false
+  },
+  {
+    "id": "e78619a426",
+    "title": "コード/API関数/setLifeformScale",
+    "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FsetLifeformScale",
+    "timestamp": "2026/11/30 20:10:51",
+    "diff": "- &aname(ts){Ts:};\n- #fold(日本語版 ここをクリックして表示,open){{{{\n- #code_x{{{\n- /**\n- * 生命体の大きさを設定(視覚的、物理的(当たり判定など))\n- *\n- * @example\n- * // コードを実行したプレイヤーの大きさを通常(scale1)の2倍(scale2)に設定\n- * api.setLifeformScale(myId,2);\n- */\n- setLifeformScale(lifeformId: LifeformId, scale: number): void\n- }\n- export type EntityId = string\n- export type LifeformId = EntityId\n- }}}\n- }}}}\n- #fold(原文 ここをクリックして表示){{{{\n- #code_x{{{\n- export interface GameApi {\n- /**\n- * Set the visual + physical scale of a lifeform. A scale of 1 is the default size,\n- *\n- * @param lifeformId\n- * @param scale Must be a finite positive number.\n- */\n- setLifeformScale(lifeformId: LifeformId, scale: number): void\n- }\n- export type EntityId = string\n- export type LifeformId = EntityId\n- }}}\n- }}}}",
+    "isComment": false,
+    "_displayTitle": "コード/API関数/setLifeformScale",
+    "_isComment": false
+  },
+  {
+    "id": "e04091d60b",
+    "title": "コード/API関数/getPosition",
+    "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FgetPosition",
+    "timestamp": "2026/11/30 20:11:02",
+    "diff": "- &aname(ts){Ts:};\n- >\n- #fold(日本語版 ここをクリックして表示,open){{{{\n- #code_x{{{\n- export interface GameApi { //=api\n- /**\n- * プレイヤー,エンティティの座標を取得\n- * @param entityId - 取得対象のエンティティID\n- * @example\n- * // コードブロック実行者の座標を取得\n- * api.getPosition(myId);\n- */\n- getPosition(entityId: EntityId): Pos\n- }\n- export type EntityId = string\n- /**\n- * 座標[x,y,z]\n- */\n- export type Pos = [number, number, number]\n- }}}\n- }}}}\n- #fold(原文 ここをクリックして表示){{{{\n- #code_x{{{\n- export interface GameApi {\n- /**\n- * Get position of a player / entity.\n- * @param entityId\n- */\n- getPosition(entityId: EntityId): Pos\n- }\n- export type EntityId = string\n- export type Pos = [number, number, number]\n- }}}\n- }}}}",
+    "isComment": false,
+    "_displayTitle": "コード/API関数/getPosition",
+    "_isComment": false
+  },
+  {
+    "id": "710c62c8a9",
+    "title": "コード/API関数/setPosition",
+    "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FsetPosition",
+    "timestamp": "2026/11/30 20:11:12",
+    "diff": "- &aname(ts){Ts:};\n- #fold(日本語版 ここをクリックして表示,open){{{{\n- #code_x{{{\n- export interface GameApi { //=api\n- /**\n- * プレイヤー, エンティティの位置を設定\n- * @param entityId - 設定対象のエンティティ\n- * @param x - Pos[x,y,z]にもできる、その場合y,zは渡さない\n- * @param y\n- * @param z\n- * @example\n- * // コードを実行したプレイヤーを[100,10,100]へ移動、テレポートさせる。\n- * api.setPosition(myId,[100,10,100]);\n- */\n- setPosition(entityId: EntityId, x: number | Pos, y?: number, z?: number): void\n- }\n- export type EntityId = string\n- /**\n- * 座標[x,y,z]\n- */\n- export type Pos = [number, number, number]\n- }}}\n- }}}}\n- #fold(原文 ここをクリックして表示){{{{\n- #code_x{{{\n- export interface GameApi {\n- /**\n- * Set position of a player / entity.\n- * @param entityId\n- * @param x Can also be an array, in which case y and z shouldn't be passed\n- * @param y\n- * @param z\n- */\n- setPosition(entityId: EntityId, x: number | number[], y?: number, z?: number): void\n- }\n- export type EntityId = string\n- }}}\n- }}}}",
+    "isComment": false,
+    "_displayTitle": "コード/API関数/setPosition",
+    "_isComment": false
+  },
+  {
+    "id": "ef3c246f0e",
+    "title": "コード/API関数/setWalkThroughType",
+    "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FsetWalkThroughType",
+    "timestamp": "2026/11/30 20:11:25",
+    "diff": "- &aname(ts){Ts:};\n- #fold(日本語版 ここをクリックして表示,open){{{{\n- #code_x{{{\n- export interface GameApi {\n- /**\n- * 指定した種類のブロックをプレイヤーが通り抜けられるように設定する\n- * 通常は固体で通り抜けられないブロックを通り抜ける時、内部にいる間わずかな視覚的な不具合が発生する\n- *\n- * 通り抜けられないブロック(このAPIで指定したものも含む)の中にいて、かつ上にスペースがある場合、そのブロックの上に押し上げられる\n- * この設定を解除(通り抜け不可に)して押し上げられることを防ぐには、設定解除前にブロックの破壊を\n- *\n- * @param playerId - 設定対象のプレイヤー\n- * @param blockName - ブロックの名前\n- * @param disable - trueで設定を解除し,通常に戻す(通常が通り抜け可能の場合,通り抜け可能のまま)　通り抜け可能にする場合は指定の必要なし\n- * @example\n- * // 草ブロックをすり抜け可能にする\n- * api.setWalkThroughType(myId,\"Grass Block\");\n- *\n- * //草ブロックを通常通りすり抜け不可に戻す\n- * api.setWalkThroughType(myId,\"Grass Block\",true);\n- */\n- setWalkThroughType(playerId: PlayerId, blockName: BlockName, disable?: boolean): void\n- }\n- export type EntityId = string\n- export type LifeformId = EntityId\n- export type PlayerId = LifeformId\n- export type BlockName = string\n- }}}\n- }}}}\n- #fold(原文 ここをクリックして表示){{{{\n- #code_x{{{\n- /**\n- * Allow a player to walk through a type of block. For blocks that are normally solid and not seethrough, the player will experience slight visual glitches while inside the block.\n- *\n- * A player standing inside a block that turns solid for them is lifted onto it if there is room above. To let them stay where they are, remove the block before making its type solid again.\n- *\n- * @param playerId\n- * @param blockName\n- * @param disable If you've enabled a player to walk through a block and want to make the block solid for them again, pass this with true. Otherwise you only need to pass playerId and blockName\n- */\n- setWalkThroughType(playerId: PlayerId, blockName: BlockName, disable?: boolean): void\n- }}}\n- }}}}",
+    "isComment": false,
+    "_displayTitle": "コード/API関数/setWalkThroughType",
+    "_isComment": false
+  },
+  {
     "id": "279953b923",
     "title": "コード/API関数/setWalkThroughRect",
     "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FsetWalkThroughRect",
