@@ -1,5 +1,15 @@
 [
   {
+    "id": "262aed5dfe",
+    "title": "Store",
+    "url": "https://bloxd.wikiru.jp/?Store",
+    "timestamp": "2026/11/30 14:05:25",
+    "diff": "- &color(,#ffffcc){#shadowheader(1,目次)};\n+ &nbsp;\n+ #shadowheader(1,目次)",
+    "isComment": false,
+    "_displayTitle": "Store",
+    "_isComment": false
+  },
+  {
     "id": "9b663a2e0a",
     "title": "Store",
     "url": "https://bloxd.wikiru.jp/?Store",
