@@ -1,5 +1,25 @@
 [
   {
+    "id": "9271319b39",
+    "title": "コード/API関数/getPosition",
+    "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FgetPosition",
+    "timestamp": "2026/11/30 12:38:35",
+    "diff": "- &aname(getPosition_ts){Ts:};\n- >\n- #fold(日本語版 ここをクリックして表示,open){{{{\n- #code_x{{{\n- export interface GameApi { //=api\n- /**\n- * プレイヤー,エンティティの座標を取得\n- * @param entityId - 取得対象のエンティティID\n- * @example\n- * // コードブロック実行者の座標を取得\n- * api.getPosition(myId);\n- */\n- getPosition(entityId: EntityId): Pos\n- }\n- export type EntityId = string\n- /**\n- * 座標[x,y,z]\n- */\n- export type Pos = [number, number, number]\n- }}}\n- }}}}\n- #fold(原文 ここをクリックして表示){{{{\n- #code_x{{{\n- export interface GameApi {\n- /**\n- * Get position of a player / entity.\n- * @param entityId\n- */\n- getPosition(entityId: EntityId): Pos\n- }\n- export type EntityId = string\n- export type Pos = [number, number, number]\n- }}}\n- }}}}",
+    "isComment": false,
+    "_displayTitle": "コード/API関数/getPosition",
+    "_isComment": false
+  },
+  {
+    "id": "47d040291b",
+    "title": "コード/API関数/setPosition",
+    "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FsetPosition",
+    "timestamp": "2026/11/30 12:38:48",
+    "diff": "- &aname(setPosition_ts){Ts:};\n- #fold(日本語版 ここをクリックして表示,open){{{{\n- #code_x{{{\n- export interface GameApi { //=api\n- /**\n- * プレイヤー, エンティティの位置を設定\n- * @param entityId - 設定対象のエンティティ\n- * @param x - Pos[x,y,z]にもできる、その場合y,zは渡さない\n- * @param y\n- * @param z\n- * @example\n- * // コードを実行したプレイヤーを[100,10,100]へ移動、テレポートさせる。\n- * api.setPosition(myId,[100,10,100]);\n- */\n- setPosition(entityId: EntityId, x: number | Pos, y?: number, z?: number): void\n- }\n- export type EntityId = string\n- /**\n- * 座標[x,y,z]\n- */\n- export type Pos = [number, number, number]\n- }}}\n- }}}}\n- #fold(原文 ここをクリックして表示){{{{\n- #code_x{{{\n- export interface GameApi {\n- /**\n- * Set position of a player / entity.\n- * @param entityId\n- * @param x Can also be an array, in which case y and z shouldn't be passed\n- * @param y\n- * @param z\n- */\n- setPosition(entityId: EntityId, x: number | number[], y?: number, z?: number): void\n- }\n- export type EntityId = string\n- }}}\n- }}}}",
+    "isComment": false,
+    "_displayTitle": "コード/API関数/setPosition",
+    "_isComment": false
+  },
+  {
     "id": "6faa500a7f",
     "title": "コード/API関数/setLifeformScale",
     "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FsetLifeformScale",
