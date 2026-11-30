@@ -1,5 +1,15 @@
 [
   {
+    "id": "6faa500a7f",
+    "title": "コード/API関数/setLifeformScale",
+    "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FsetLifeformScale",
+    "timestamp": "2026/11/30 12:36:07",
+    "diff": "+ #navi(コード/API関数);\n+ #style(width:90%;align-items: left;display:flex;margin:0 auto;justify-content:left;gap:20px;background-color:#DCFCE7;padding:0px 20px;border-radius:10px;){{{\n+ #style(width:250px;text-align:center;){{\n+ &size(15){&aname(setLifeformScale){''setLifeformScale''};};&br;生命体の大きさを設定\n+ &fa(lg){cat}; &fa(lg){user}; &fa(lg){pen_ruler};\n+ }}\n+ #style(width:500px;){{\n+ Type: &fa(color=#38A169,lg){arrow-right-from-bracket};&color(#2F855A){''出力''}; ・ &fa(color=#DC3545,lg){x};返り値なし\n+ Copy: &clipboard{&size(10){&color(,white){api.setLifeformScale(lifeformId,scale);};};};\n+ &tag(API_入力,API_生命体);\n+ }}\n+ }}}\n+ &aname(setLifeformScale_desc){Desc:};\n+ 生命体の大きさを設定する\n+ &aname(setLifeformScale_args){Args:};\n+ >\n+ |必須|引数名|説明|>|型|h\n+ |◯|lifeformId|取得対象の生命体|[[LifeformId>コード/型#LifeformId]]|生命体のID|\n+ |◯|scale|大きさ&br;正の有限値((0より大きく、無限でない数))で指定|[[number>コード/型#number]]|数値|\n+ &aname(setLifeformScale_ex1){Example:};\n+ > コードを実行したプレイヤーの大きさを通常(scale1)の2倍(scale2)に設定する。\n+ #code_x{{{\n+ api.setLifeformScale(myId,2);\n+ }}}\n+ #navi(コード/API関数);",
+    "isComment": false,
+    "_displayTitle": "コード/API関数/setLifeformScale",
+    "_isComment": false
+  },
+  {
     "id": "2060839e02",
     "title": "コード/API関数/getLifeformScale",
     "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FgetLifeformScale",
