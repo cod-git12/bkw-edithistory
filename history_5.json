@@ -1,5 +1,15 @@
 [
   {
+    "id": "d9d1507324",
+    "title": "コード/API関数/getLifeformScale",
+    "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FgetLifeformScale",
+    "timestamp": "2026/11/30 12:19:10",
+    "diff": "- |◯|lifeformId|取得対象の生命体|[[LifeformId>コード/型#LifeformId]]|生命体ーのID|\n+ |◯|lifeformId|取得対象の生命体|[[LifeformId>コード/型#LifeformId]]|生命体のID|",
+    "isComment": false,
+    "_displayTitle": "コード/API関数/getLifeformScale",
+    "_isComment": false
+  },
+  {
     "id": "f035d13387",
     "title": "コード/API関数/setWalkThroughRect",
     "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FsetWalkThroughRect",
