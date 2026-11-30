@@ -1,5 +1,15 @@
 [
   {
+    "id": "ca09051902",
+    "title": "Store",
+    "url": "https://bloxd.wikiru.jp/?Store",
+    "timestamp": "2026/11/30 13:53:16",
+    "diff": "- -購入価格\n- -&nbsp;\n+ -概要\n+ -&nbsp;購入価格&nbsp;\n+ Super Rank\n+ -概要\n+ -購入特典\n+ BANDLES\n+ -概要\n+ -バンドル購入特典\n+ CHARACTER\n+ -概要\n+ -キャラクター\n- &nbsp;",
+    "isComment": false,
+    "_displayTitle": "Store",
+    "_isComment": false
+  },
+  {
     "id": "c888631f89",
     "title": "Store",
     "url": "https://bloxd.wikiru.jp/?Store",
