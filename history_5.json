@@ -1,5 +1,15 @@
 [
   {
+    "id": "2ae8cc6f5b",
+    "title": "コード/API関数/getLifeformScale",
+    "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FgetLifeformScale",
+    "timestamp": "2026/11/30 12:20:25",
+    "diff": "- /**\n- * Get the scale of a lifeform.\n- * @param lifeformId\n- */\n- getLifeformScale(lifeformId: LifeformId): number\n- }\n- export type EntityId = string\n- export type LifeformId = EntityId\n- }}}\n- }}}}\n- #fold(原文 ここをクリックして表示){{{{\n- #code_x{{{\n- export interface GameApi {\n+ #fold(原文 ここをクリックして表示){{{{\n+ #code_x{{{\n+ export interface GameApi {\n+ /**\n+ * Get the scale of a lifeform.\n+ * @param lifeformId\n+ */\n+ getLifeformScale(lifeformId: LifeformId): number\n+ }\n+ export type EntityId = string\n+ export type LifeformId = EntityId\n+ }}}\n+ }}}}",
+    "isComment": false,
+    "_displayTitle": "コード/API関数/getLifeformScale",
+    "_isComment": false
+  },
+  {
     "id": "d9d1507324",
     "title": "コード/API関数/getLifeformScale",
     "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FgetLifeformScale",
