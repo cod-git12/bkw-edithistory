@@ -1,5 +1,15 @@
 [
   {
+    "id": "38ffe731c0",
+    "title": "コード/型",
+    "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2F%E5%9E%8B",
+    "timestamp": "2026/11/30 12:21:28",
+    "diff": "+ : &aname(number){number}; | 数値\n+ : &aname(string){string}; | 文字列",
+    "isComment": false,
+    "_displayTitle": "コード/型",
+    "_isComment": false
+  },
+  {
     "id": "2ae8cc6f5b",
     "title": "コード/API関数/getLifeformScale",
     "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FgetLifeformScale",
