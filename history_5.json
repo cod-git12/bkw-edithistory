@@ -1,5 +1,15 @@
 [
   {
+    "id": "94e6ae9ac3",
+    "title": "Store",
+    "url": "https://bloxd.wikiru.jp/?Store",
+    "timestamp": "2026/12/1 10:18:21",
+    "diff": "+ #contents\n+ #shadowheader(1,目次)\n+ *Super Gem [#p8336817]\n+ #\"width:auto; padding:5px 20px 0px 20px; background-color:#ddeeff; border-radius:20px;\"{{\n+ #flex_container(space-around){{{\n+ #flex_box{{\n+ &fa(5x,color=#ffcc00){fas fa-zap};\n+ }}\n+ #flex_box(470){{\n+ CENTER:&size(23){''スーパーランク''};\n+ #hr\n+ CENTER:スーパーランク（英：Super Rank）とは、Bloxdの課金要素である。\n+ }}\n+ }}}\n+ }}",
+    "isComment": false,
+    "_displayTitle": "Store",
+    "_isComment": false
+  },
+  {
     "id": "4296f90d55",
     "title": "モブ/ヤマネコ",
     "url": "https://bloxd.wikiru.jp/?%E3%83%A2%E3%83%96%2F%E3%83%A4%E3%83%9E%E3%83%8D%E3%82%B3",
