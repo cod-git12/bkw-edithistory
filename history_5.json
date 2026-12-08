@@ -1,5 +1,15 @@
 [
   {
+    "id": "79e3243b29",
+    "title": "実績",
+    "url": "https://bloxd.wikiru.jp/?%E5%AE%9F%E7%B8%BE",
+    "timestamp": "2026/12/8 17:39:00",
+    "diff": "- |General|No.5|BGCOLOR(#2e80ee):&attachref(./try_again_2.png,,50x50);|何度も挑戦&br;Try, Try Again|10試合連続で負けても、そのままプレイを続けよう。負けるたびに、それが練習になる！&br;Play on through 10 lost matches. Every loss is practice!&br;(ヒント: うまくいかなくても諦めないで続けよう)&br;(Hint: Keep going, even when it doesn't go your way)|BGCOLOR(#ff922b):Legendary&br;Secret|BGCOLOR(#2e80ee):Easy|BGCOLOR(#2e80ee):+100|\n+ |General|No.5|BGCOLOR(#2e80ee):&attachref(./try_again_2.png,,50x50);|何度も挑戦&br;Try, Try Again|10試合連続で負けても、そのままプレイを続けよう。&br;負けるたびに、それが練習になる！&br;Play on through 10 lost matches. Every loss is practice!&br;(ヒント: うまくいかなくても諦めないで続けよう)&br;(Hint: Keep going, even when it doesn't go your way)|BGCOLOR(#ff922b):Legendary&br;Secret|BGCOLOR(#2e80ee):Easy|BGCOLOR(#2e80ee):+100|",
+    "isComment": false,
+    "_displayTitle": "実績",
+    "_isComment": false
+  },
+  {
     "id": "3e9c27a95b",
     "title": "アップデートログ2026",
     "url": "https://bloxd.wikiru.jp/?%E3%82%A2%E3%83%83%E3%83%97%E3%83%87%E3%83%BC%E3%83%88%E3%83%AD%E3%82%B02026",
