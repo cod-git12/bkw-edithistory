@@ -1,5 +1,15 @@
 [
   {
+    "id": "332dbc641f",
+    "title": "コード/API関数/getPosition",
+    "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FgetPosition",
+    "timestamp": "2026/12/17 21:27:42",
+    "diff": "- Type: &fa(color=#1E3A8A,lg){arrow-right-from-bracket};&color(#1E40AF){''入力''};\n- Copy: &clipboard{&size(10){&color(,white){api.getPosition(entityId);};};};\n+ Type: &fa(color=#1E3A8A,lg){arrow-right-to-bracket};&color(#1E40AF){''入力''};\n- プレイヤー, エンティティの位置を取得。\n+ プレイヤー,エンティティの座標を取得\n+ api.getPosition(entityId)\n- > Pos ([x,y,z])\n+ > Pos=[x,y,z]\n- &aname(getPosition_ex1){Example:};\n+ &aname(getPosition_ex1){Example1:};\n- 結果例: チャット欄にメッセージが送信される。\n- Log: [10026.91015625, 100002.6640625, 10071.5126953125]\n- Log: \"Your position is\n- x: 10026.91015625,\n- y: 100002.6640625,\n- z: 10071.5126953125\"",
+    "isComment": false,
+    "_displayTitle": "コード/API関数/getPosition",
+    "_isComment": false
+  },
+  {
     "id": "5b93fdd091",
     "title": "ゲームモード/サンドボックス サバイバル",
     "url": "https://bloxd.wikiru.jp/?%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%A2%E3%83%BC%E3%83%89%2F%E3%82%B5%E3%83%B3%E3%83%89%E3%83%9C%E3%83%83%E3%82%AF%E3%82%B9+%E3%82%B5%E3%83%90%E3%82%A4%E3%83%90%E3%83%AB",
