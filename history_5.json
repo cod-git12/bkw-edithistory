@@ -1,5 +1,15 @@
 [
   {
+    "id": "4ddc938a1e",
+    "title": "コード/API関数/setWalkThroughType",
+    "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FsetWalkThroughType",
+    "timestamp": "2026/12/20 8:04:26",
+    "diff": "- #style(width:250px;text-align:center;){{\n+ #style(width:320px;text-align:center;){{\n- Type: &fa(color=#38A169,lg){arrow-right-from-bracket};&color(#2F855A){''出力''}; ・ &fa(color=#DC3545,lg){x};返り値なし\n- Copy: &clipboard{&size(10){&color(,white){api.setWalkThroughType(playerId, blockName, disable?);};};};\n- &tag(API_出力,API_すり抜け設定,API_プレイヤー対象,API_ブロック);\n+ &aname(setWalkThroughType_type);Type: &fa(color=#38A169,lg){arrow-right-from-bracket};&color(#2F855A){''出力''};\n+ &tag(API_出力,API_すり抜け,API_プレイヤー,API_ ブロック);\n+ &aname(setWalkThroughType_return);Return: なし\n- &aname(setWalkThroughType_desc){Desc:};\n- 指定した種類のブロックをプレイヤーが通り抜けられるように設定する。\n- 通常は固体で通り抜けられないブロックを通り抜ける時、内部にいる間わずかな視覚的な不具合が発生する。\n- 通り抜けられないブロック(このAPIで指定したものも含む)の中にいて、かつ上にスペースがある場合、そのブロックの上に押し上げられる。&br;この設定を解除(通り抜け不可に)して押し上げられることを防ぐには、設定解除前にブロックの破壊をすること。\n+ ***Desc [#setWalkThroughType_desc]\n+ 指定した種類のブロックをプレイヤーが通り抜けられるように設定\n+ 通常は固体で通り抜けられないブロックを通り抜ける時、内部にいる間わずかな視覚的な不具合が発生\n+ 通り抜けられないブロック(このAPIで指定したものも含む)の中にいて、かつ上にスペースがある場合、そのブロックの上に押し上げられる&br;この設定を解除(通り抜け不可に)して押し上げられることを防ぐには、設定解除前にブロックの破壊を\n- &aname(setWalkThroughType_args){Args:};\n- >\n- |必須|引数名|説明|>|型|h\n- |◯|playerId|設定対象のプレイヤー|[[PlayerId>コード/型#PlayerId]]|プレイヤーのID|\n- |◯|blockName|ブロックの名前|BlockName|ブロック名のいずれか|\n- |✕|disable|無効化|[[boolean>コード/型#boolean]]|trueで設定を解除し,通常に戻す(通常が通り抜け可能の場合,通り抜け可能のまま)&br;通り抜け可能にする場合は指定の必要なし|\n+ ***Args [#setWalkThroughType_args]\n+ > &clipboard{api.setWalkThroughType(playerId, blockName, disable?);};\n+ |順番|必須|引数名|説明|>|型|h\n+ |#1|◯|playerId|設定対象のプレイヤー|[[PlayerId>コード/型#PlayerId]]|プレイヤーのID|\n+ |#2|◯|blockName|ブロックの名前|[[BlockName>コード/型#BlockName]]|ブロック名のいずれか|\n+ |#3|✕|disable|無効化|[[boolean>コード/型#boolean]]|trueで設定を解除し,通常に戻す(通常が通り抜け可能の場合,通り抜け可能のまま)&br;通り抜け可能にする場合は指定の必要なし|\n- &aname(setWalkThroughType_ex1){Example:};\n+ ***Example1 [#setWalkThroughType_ex1]\n- &aname(setWalkThroughType_ex2){Example2:};\n+ ***Example2 [#setWalkThroughType_ex2]",
+    "isComment": false,
+    "_displayTitle": "コード/API関数/setWalkThroughType",
+    "_isComment": false
+  },
+  {
     "id": "f210df6420",
     "title": "コード/API関数/setLifeformScale",
     "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FsetLifeformScale",
