@@ -1,5 +1,15 @@
 [
   {
+    "id": "a06f1941bc",
+    "title": "コード/API関数/getPosition",
+    "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FgetPosition",
+    "timestamp": "2026/12/19 20:19:03",
+    "diff": "- &aname(getPosition_return);Return: Pos=[x,y,z]\n+ &aname(getPosition_return);Return: Pos\n- |必須|引数名|説明|>|型|h\n- |◯|entityId|取得対象のエンティティ|[[EntityId>コード/型#EntityId]]|エンティティのID|\n+ |順番|必須|引数名|説明|>|型|h\n+ |#1|◯|entityId|取得対象のエンティティ|[[EntityId>コード/型#EntityId]]|エンティティのID|",
+    "isComment": false,
+    "_displayTitle": "コード/API関数/getPosition",
+    "_isComment": false
+  },
+  {
     "id": "029f822ad0",
     "title": "コード/API関数/getPosition",
     "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FgetPosition",
