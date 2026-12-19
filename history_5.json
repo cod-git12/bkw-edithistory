@@ -1,5 +1,15 @@
 [
   {
+    "id": "158c96871b",
+    "title": "コード/API関数/setPosition",
+    "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FsetPosition",
+    "timestamp": "2026/12/19 20:30:55",
+    "diff": "- &aname(setPosition_return);Return: void\n+ &aname(setPosition_return);Return: なし",
+    "isComment": false,
+    "_displayTitle": "コード/API関数/setPosition",
+    "_isComment": false
+  },
+  {
     "id": "7ce89537cc",
     "title": "コード/API関数/setPosition",
     "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FsetPosition",
