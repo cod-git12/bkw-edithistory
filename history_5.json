@@ -1,5 +1,15 @@
 [
   {
+    "id": "d637645ad9",
+    "title": "コード/API関数/setWalkThroughRect",
+    "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FsetWalkThroughRect",
+    "timestamp": "2026/12/20 8:24:58",
+    "diff": "- #style(width:250px;text-align:center;){{\n+ #style(width:320px;text-align:center;){{\n- Type: &fa(color=#38A169,lg){arrow-right-from-bracket};&color(#2F855A){''出力''}; ・ &fa(color=#DC3545,lg){x};返り値なし\n- Copy: &clipboard{&size(10){&color(,white){api.setWalkThroughRect(playerId, pos1, pos2, updateType);};};};\n- &tag(API_出力,API_すり抜け設定,API_プレイヤー対象,API_ブロック);\n+ &aname(setWalkThroughRect_type);Type: &fa(color=#38A169,lg){arrow-right-from-bracket};&color(#2F855A){''出力''};\n+ &tag(API_出力,API_すり抜け,API_プレイヤー,API_ ブロック);\n+ &aname(setWalkThroughRect_return);Return: なし\n- &aname(setWalkThroughRect_desc){Desc:};\n+ ***Desc [#setWalkThroughRect_desc]\n- &aname(setWalkThroughRect_args){Args:};\n- > '''公式文章においてpos1,pos2の型はnumber[]、[x, y, z]と定義されていますが、これには型Posの方が適します。そのため、このページではこの編集を行っています。'''\n- |必須|引数名|説明|>|型|h\n- |◯|playerId|設定対象のプレイヤー|[[PlayerId>コード/型#PlayerId]]|プレイヤーのID|\n- |◯|pos1|範囲の始点|Pos||\n- |◯|pos2|範囲の終点|Pos||\n- |◯|updateType|更新の種類(通り抜けの不可を指定)|WalkThroughType|0&#124;1&#124;2&br;0で通り抜け不可&br;1で通り抜け可能&br;2で設定解除(デフォルト化)|\n+ ***Args [#setWalkThroughRect_args]\n+ > &clipboard{api.setWalkThroughRect(playerId, pos1, pos2, updateType);};\n+ |順番|必須|引数名|説明|>|型|h\n+ |#1|◯|playerId|設定対象のプレイヤー|[[PlayerId>コード/型#PlayerId]]|プレイヤーのID|\n+ |#2|◯|pos1|範囲の始点|[[Pos>コード/型#Pos]]|座標[x,y,z]|\n+ |#3|◯|pos2|範囲の終点|[[Pos>コード/型#Pos]]|~|\n+ |#4|◯|updateType|更新の種類(通り抜けの不可を指定)|WalkThroughType|0&#124;1&#124;2&br;0で通り抜け不可&br;1で通り抜け可能&br;2で設定解除(デフォルト化)|\n- &aname(setWalkThroughRect_ex1){Example:};\n- > 実行したコードブロックをすり抜け可能にする。\n+ ***Example1 [#setWalkThroughRect_ex1]\n+ > このコードを書いて実行したコードブロックをすり抜け可能にする。\n- &aname(setWalkThroughRect_ex2){Example2:};\n+ ***Example2 [#setWalkThroughRect_ex2]",
+    "isComment": false,
+    "_displayTitle": "コード/API関数/setWalkThroughRect",
+    "_isComment": false
+  },
+  {
     "id": "4ddc938a1e",
     "title": "コード/API関数/setWalkThroughType",
     "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FsetWalkThroughType",
