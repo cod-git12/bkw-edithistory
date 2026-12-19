@@ -1,5 +1,15 @@
 [
   {
+    "id": "f210df6420",
+    "title": "コード/API関数/setLifeformScale",
+    "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FsetLifeformScale",
+    "timestamp": "2026/12/20 8:02:03",
+    "diff": "- 視覚的、物理的((当たり判定などを意味すると考えられる))な生命体の大きさを設定。\n- 体の成長は、scale=50(幅25ブロック、高さ90ブロック)で停止。&br;それ以上になると、モデルだけ((視覚的、当たり判定を伴わないもの))が拡大。\n- [[getLifeformScale>コード/API関数/getLifeformScale]]では32ビット精度で返される。(0.7は0.699999988079071として読み取られる)\n+ 視覚的、物理的((当たり判定などを意味すると考えられる))な生命体の大きさを設定\n+ 体の成長は、scale=50(幅25ブロック、高さ90ブロック)で停止&br;それ以上になると、モデルだけ((視覚的、当たり判定を伴わないもの))が拡大\n+ // - [[getLifeformScale>コード/API関数/getLifeformScale]]では32ビット精度で返される。(0.7は0.699999988079071として読み取られる)",
+    "isComment": false,
+    "_displayTitle": "コード/API関数/setLifeformScale",
+    "_isComment": false
+  },
+  {
     "id": "d3856309ec",
     "title": "ゲームモード/コンテインメントブリーチ",
     "url": "https://bloxd.wikiru.jp/?%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%A2%E3%83%BC%E3%83%89%2F%E3%82%B3%E3%83%B3%E3%83%86%E3%82%A4%E3%83%B3%E3%83%A1%E3%83%B3%E3%83%88%E3%83%96%E3%83%AA%E3%83%BC%E3%83%81",
