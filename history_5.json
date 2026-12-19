@@ -1,5 +1,15 @@
 [
   {
+    "id": "7ce89537cc",
+    "title": "コード/API関数/setPosition",
+    "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FsetPosition",
+    "timestamp": "2026/12/19 20:29:36",
+    "diff": "- #style(width:250px;text-align:center;){{\n+ #style(width:320px;text-align:center;){{\n- Type: &fa(color=#38A169,lg){arrow-right-from-bracket};&color(#2F855A){''出力''}; ・ &fa(color=#DC3545,lg){x};返り値なし\n- Copy: &clipboard{&size(10){&color(,white){api.setPosition(entityId);};};};\n+ &aname(setPosition_type);Type: &fa(color=#38A169,lg){arrow-right-from-bracket};&color(#2F855A){''出力''};\n+ &aname(setPosition_return);Return: void\n- &aname(setPosition_desc){Desc:};\n- プレイヤー, エンティティの位置を設定。\n+ ***Desc [#setPosition_desc]\n+ プレイヤー, エンティティの位置を設定\n- &aname(setPosition_args){Args:};\n- > '''公式文章においてxはnumber[]でも可能とされていますが、これには型Posの方が適します。そのため、このページではこの編集を行っています。'''\n- |必須|引数名|説明|>|型|h\n- |◯|entityId|設定対象のエンティティ|[[EntityId>コード/型#EntityId]]|エンティティのID|\n- |◯|x|設定先のX座標&br;または[x,y,z]で座標(この場合y,zは渡さない。)|number &#124; Pos|数値 &#124; 座標|\n- |△|y?|設定先のY座標|number|数値|\n- |△|z?|設定先のZ座標|number|数値|\n+ ***Args [#setPosition_args]\n+ > &clipboard{api.setPosition(entityId, x, y?, z?);};\n+ |順番|必須|引数名|説明|>|型|h\n+ |#1|◯|entityId|設定対象のエンティティ|[[EntityId>コード/型#EntityId]]|エンティティのID|\n+ |#2|◯|x|設定先のX座標&br;または[x,y,z]で座標(この場合y,zは渡さない。)|[[number>コード/型#number]] &#124; [[Pos>コード/型#Pos]]((公式文章においてxはnumber[]でも可能とされていますが、これには型Posの方が適します。))|数値 または 座標|\n+ |#3|✕|y|設定先のY座標|[[number>コード/型#number]]|数値|\n+ |#4|✕|z|設定先のZ座標|[[number>コード/型#number]]|数値|\n- &aname(setPosition_ex1){Example:};\n+ ***Example1 [#setPosition_ex1]\n- &aname(setPosition_ex2){Example2:};\n+ ***Example2 [#setPosition_ex2]",
+    "isComment": false,
+    "_displayTitle": "コード/API関数/setPosition",
+    "_isComment": false
+  },
+  {
     "id": "480fc80f92",
     "title": "コード/API関数/getPosition",
     "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FgetPosition",
