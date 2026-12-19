@@ -1,5 +1,15 @@
 [
   {
+    "id": "fa731e9716",
+    "title": "コード/API関数/getPlayerIds",
+    "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FgetPlayerIds",
+    "timestamp": "2026/12/20 8:51:24",
+    "diff": "+ #navi(コード/API関数);\n+ #style(width:90%;align-items: left;display:flex;margin:0 auto;justify-content:left;gap:20px;background-color:#DBEAFE;padding:0px 20px;border-radius:10px;){{{\n+ #style(width:320px;text-align:center;){{\n+ &size(15){&aname(getPlayerIds){''getPlayerIds''};};&br;全プレイヤーのID取得\n+ &fa(lg){users}; &fa(lg){door-open}; &fa(lg){magnifying-glass};\n+ }}\n+ #style(width:500px;){{\n+ &aname(getPlayerIds_type);Type: &fa(color=#1E3A8A,lg){arrow-right-to-bracket};&color(#1E40AF){''入力''};\n+ &tag(API_入力,API_プレイヤー,API_ロビー);\n+ &aname(getPlayerIds_return);Return: [[PlayerId>コード/型#PlayerId]][]\n+ }}\n+ }}}\n+ ***Desc [#getPlayerIds_desc]\n+ 全ての(ロビーにいる)プレイヤーのIDを取得\n+ ***Args [#getPlayerIds_args]\n+ > &clipboard{api.getPlayerIds();};\n+ 引数なし\n+ ***Example1 [#getPlayerIds_ex1]\n+ > プレイヤーのIDのリストをログ出力する。\n+ #code_x{{{\n+ console.log(api.getPlayerIds());\n+ }}}\n+ ***Example2 [#getPlayerIds_ex2]\n+ > 他のAPI関数と組み合わせて使う応用的な例。\n+ ここでは[[getEntityName>コード/API関数/getEntityName]]を用いて、各プレイヤーごとに名前を取得し、ログ出力してる。\n+ #code_x{{{\n+ api.getPlayerIds().forEach(pId=>{\n+ console.log(api.getEntityName(pId));\n+ })\n+ }}}\n+ #navi(コード/API関数);",
+    "isComment": false,
+    "_displayTitle": "コード/API関数/getPlayerIds",
+    "_isComment": false
+  },
+  {
     "id": "d637645ad9",
     "title": "コード/API関数/setWalkThroughRect",
     "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FsetWalkThroughRect",
