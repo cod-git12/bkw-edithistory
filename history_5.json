@@ -1,5 +1,15 @@
 [
   {
+    "id": "1f8bb6804d",
+    "title": "コード/API関数/getLifeformScale",
+    "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FgetLifeformScale",
+    "timestamp": "2026/12/19 20:38:33",
+    "diff": "- #style(width:250px;text-align:center;){{\n+ #style(width:320px;text-align:center;){{\n- Type: &fa(color=#1E3A8A,lg){arrow-right-from-bracket};&color(#1E40AF){''入力''};\n- Copy: &clipboard{&size(10){&color(,white){api.getLifeformScale(lifeformId);};};};\n- &tag(API_入力,API_生命体);\n+ &aname(getLifeformScale_type);Type: &fa(color=#1E3A8A,lg){arrow-right-to-bracket};&color(#1E40AF){''入力''};\n+ &tag(API_入力,API_生命体,API_大きさ);\n+ &aname(getLifeformScale_return);Return: LifeformScale\n- &aname(getLifeformScale_desc){Desc:};\n- 生命体の大きさを取得。\n+ ***Desc [#getLifeformScale_desc]\n+ 生命体の大きさを取得\n- &aname(getLifeformScale_args){Args:};\n- >\n- |必須|引数名|説明|>|型|h\n- |◯|lifeformId|取得対象の生命体|[[LifeformId>コード/型#LifeformId]]|生命体のID|\n+ ***Args [#getLifeformScale_args]\n+ > &clipboard{api.getLifeformScale(lifeformId);};\n+ |順番|必須|引数名|説明|>|型|h\n+ |#1|◯|lifeformId|取得対象の生命体|[[LifeformId>コード/型#LifeformId]]|生命体のID|\n- &aname(getLifeformScale_ex1){Example:};\n+ ***Example1 [#getLifeformScale_ex1]\n+ 結果例: 1",
+    "isComment": false,
+    "_displayTitle": "コード/API関数/getLifeformScale",
+    "_isComment": false
+  },
+  {
     "id": "86039dbf38",
     "title": "コード/API関数/setPosition",
     "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FsetPosition",
