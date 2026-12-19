@@ -1,5 +1,15 @@
 [
   {
+    "id": "be892c471d",
+    "title": "コード/API関数/setLifeformScale",
+    "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FsetLifeformScale",
+    "timestamp": "2026/12/19 21:08:14",
+    "diff": "- &aname(setLifeformScale_return);Return: void\n+ &aname(setLifeformScale_return);Return: なし",
+    "isComment": false,
+    "_displayTitle": "コード/API関数/setLifeformScale",
+    "_isComment": false
+  },
+  {
     "id": "47a833b0e4",
     "title": "コード/API関数/setLifeformScale",
     "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FsetLifeformScale",
