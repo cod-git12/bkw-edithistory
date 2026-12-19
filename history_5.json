@@ -1,5 +1,45 @@
 [
   {
+    "id": "a3e20b52a8",
+    "title": "コード/API関数/getPosition",
+    "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FgetPosition",
+    "timestamp": "2026/12/20 8:58:02",
+    "diff": "- &size(15){&aname(getPosition){''getPosition''};};&br;エンティティの位置を取得\n+ &size(15){&aname(getPosition){''getPosition''};};&br;エンティティの位置取得",
+    "isComment": false,
+    "_displayTitle": "コード/API関数/getPosition",
+    "_isComment": false
+  },
+  {
+    "id": "86964dda2d",
+    "title": "コード/API関数/setPosition",
+    "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FsetPosition",
+    "timestamp": "2026/12/20 8:58:10",
+    "diff": "- &size(15){&aname(setPosition){''setPosition''};};&br;エンティティの位置を設定\n+ &size(15){&aname(setPosition){''setPosition''};};&br;エンティティの位置設定",
+    "isComment": false,
+    "_displayTitle": "コード/API関数/setPosition",
+    "_isComment": false
+  },
+  {
+    "id": "34f30bf9b4",
+    "title": "コード/API関数/getLifeformScale",
+    "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FgetLifeformScale",
+    "timestamp": "2026/12/20 8:58:18",
+    "diff": "- &size(15){&aname(getLifeformScale){''getLifeformScale''};};&br;生命体の大きさを取得\n+ &size(15){&aname(getLifeformScale){''getLifeformScale''};};&br;生命体の大きさ取得",
+    "isComment": false,
+    "_displayTitle": "コード/API関数/getLifeformScale",
+    "_isComment": false
+  },
+  {
+    "id": "3a84729be9",
+    "title": "コード/API関数/setLifeformScale",
+    "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FsetLifeformScale",
+    "timestamp": "2026/12/20 8:58:24",
+    "diff": "- &size(15){&aname(setLifeformScale){''setLifeformScale''};};&br;生命体の大きさを設定\n+ &size(15){&aname(setLifeformScale){''setLifeformScale''};};&br;生命体の大きさ設定",
+    "isComment": false,
+    "_displayTitle": "コード/API関数/setLifeformScale",
+    "_isComment": false
+  },
+  {
     "id": "fa731e9716",
     "title": "コード/API関数/getPlayerIds",
     "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FgetPlayerIds",
