@@ -1,5 +1,15 @@
 [
   {
+    "id": "c24209860f",
+    "title": "ゲームモード/ワンブロック",
+    "url": "https://bloxd.wikiru.jp/?%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%A2%E3%83%BC%E3%83%89%2F%E3%83%AF%E3%83%B3%E3%83%96%E3%83%AD%E3%83%83%E3%82%AF",
+    "timestamp": "2026/12/20 10:11:53",
+    "diff": "+ Oceanから緑石系統出るようになったな --  &new{2026-12-20 (日) 10:11:52};",
+    "isComment": true,
+    "_displayTitle": "ゲームモード/ワンブロック",
+    "_isComment": true
+  },
+  {
     "id": "792bfa3643",
     "title": "コード/API関数/playerIsInGame",
     "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FplayerIsInGame",
