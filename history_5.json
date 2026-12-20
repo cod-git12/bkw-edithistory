@@ -1,5 +1,15 @@
 [
   {
+    "id": "e7ee8c57d5",
+    "title": "コード/API関数/playerIsLoggedIn",
+    "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FplayerIsLoggedIn",
+    "timestamp": "2026/12/20 20:43:20",
+    "diff": "+ #navi(コード/API関数);\n+ #style(width:90%;align-items: left;display:flex;margin:0 auto;justify-content:left;gap:20px;background-color:#DBEAFE;padding:0px 20px;border-radius:10px;){{{\n+ #style(width:320px;text-align:center;){{\n+ &size(15){&aname(playerIsLoggedIn){''playerIsLoggedIn''};};&br;ログインしているか確認\n+ &fa(lg){user}; &fa(lg){key}; &fa(lg){right-to-bracket};\n+ }}\n+ #style(width:500px;){{\n+ &aname(playerIsLoggedIn_type);Type: &fa(color=#1E3A8A,lg){arrow-right-to-bracket};&color(#1E40AF){''入力''};\n+ &tag(API_入力,API_プレイヤー);\n+ &aname(playerIsLoggedIn_return);Return: [[boolean>コード/型#boolean]]\n+ }}\n+ }}}\n+ ***Desc [#playerIsLoggedIn_desc]\n+ プレイヤーがBloxdアカウントにログインしているかどうか\n+ ゲーム内にいるゲストの場合false\n+ プレイヤーがロビーに居るかを確認するには[[playerIsInGame>コード/API関数/playerIsInGame]]を使うこと\n+ ***Args [#playerIsLoggedIn_args]\n+ > &clipboard{api.playerIsLoggedIn(playerId);};\n+ |順番|必須|引数名|説明|>|型|h\n+ |#1|◯|playerId|ログインを確認対象のプレイヤーID|[[PlayerId>コード/型#PlayerId]]|プレイヤーのID|\n+ ***Example1 [#playerIsLoggedIn_ex1]\n+ > 真偽値で自分がログインしているかをログ出力。\n+ #code_x{{{\n+ console.log(api.playerIsLoggedIn(myId));\n+ }}}\n+ ***Example2 [#playerIsLoggedIn_ex2]\n+ > メッセージで自分がログインしているかをログ出力。\n+ #code_x{{{\n+ console.log(api.playerIsLoggedIn(myId) ? \"ログイン済み\" : \"未ログイン/ゲスト状態\");\n+ }}}\n+ #navi(コード/API関数);",
+    "isComment": false,
+    "_displayTitle": "コード/API関数/playerIsLoggedIn",
+    "_isComment": false
+  },
+  {
     "id": "b3e0b4cecb",
     "title": "ゲームモード/パイレーツ",
     "url": "https://bloxd.wikiru.jp/?%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%A2%E3%83%BC%E3%83%89%2F%E3%83%91%E3%82%A4%E3%83%AC%E3%83%BC%E3%83%84",
