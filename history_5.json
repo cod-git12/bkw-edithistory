@@ -1,5 +1,15 @@
 [
   {
+    "id": "792bfa3643",
+    "title": "コード/API関数/playerIsInGame",
+    "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FplayerIsInGame",
+    "timestamp": "2026/12/20 9:57:49",
+    "diff": "+ #navi(コード/API関数);\n+ #style(width:90%;align-items: left;display:flex;margin:0 auto;justify-content:left;gap:20px;background-color:#DBEAFE;padding:0px 20px;border-radius:10px;){{{\n+ #style(width:320px;text-align:center;){{\n+ &size(15){&aname(playerIsInGame){''playerIsInGame''};};&br;ロビーに居るか確認\n+ &fa(lg){user}; &fa(lg){location-pin}; &fa(lg){house-circle-check};\n+ }}\n+ #style(width:500px;){{\n+ &aname(playerIsInGame_type);Type: &fa(color=#1E3A8A,lg){arrow-right-to-bracket};&color(#1E40AF){''入力''};\n+ &tag(API_入力,API_プレイヤー,API_ロビー);\n+ &aname(playerIsInGame_return);Return: [[boolean>コード/型#boolean]]\n+ }}\n+ }}}\n+ ***Desc [#playerIsInGame_desc]\n+ プレイヤーが現在ロビーにいるかどうかを取得\n+ ***Args [#playerIsInGame_args]\n+ > &clipboard{api.playerIsInGame(playerId);};\n+ |順番|必須|引数名|説明|>|型|h\n+ |#1|◯|playerId|確認対象のプレイヤーID|[[PlayerId>コード/型#PlayerId]]|プレイヤーのID|\n+ ***Example1 [#playerIsInGame_ex1]\n+ > 自分がロビーに居ることを確認。\n+ いないと実行できないので必ず結果はtrueになる。\n+ #code_x{{{\n+ api.playerIsInGame(myId);\n+ }}}\n+ ***Example2 [#playerIsInGame_ex2]\n+ > \"-1\"というプレイヤーIDを持つプレイヤーがロビーに居るかどうかを確認。\n+ いればtrueだが、いない場合はfalseとなる。\n+ #code_x{{{\n+ api.playerIsInGame(\"-1\");\n+ }}}\n+ #navi(コード/API関数);",
+    "isComment": false,
+    "_displayTitle": "コード/API関数/playerIsInGame",
+    "_isComment": false
+  },
+  {
     "id": "8a97383817",
     "title": "コード/API関数/setWalkThroughRect",
     "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FsetWalkThroughRect",
