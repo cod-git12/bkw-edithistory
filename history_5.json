@@ -1,5 +1,15 @@
 [
   {
+    "id": "57420dada1",
+    "title": "テクスチャパック",
+    "url": "https://bloxd.wikiru.jp/?%E3%83%86%E3%82%AF%E3%82%B9%E3%83%81%E3%83%A3%E3%83%91%E3%83%83%E3%82%AF",
+    "timestamp": "2026/12/22 21:22:34",
+    "diff": "+ // 画像fa-folder-imageは有料アイコンでfaプラグインで使用できないため、[[トップバー>記事テンプレート#mfc305b2]]は使用されない。\n+ ここでは、テクスチャパック（英：texture-packs）について解説していく。\n+ #shadowheader(1,目次)\n+ #contents\n+ *概要 [#about]\n+ テクスチャパックとは、ブロックやアイテムなどゲーム内の要素の見た目を変更する設定である。\n+ *構造 [#layout]\n+ テクスチャパックは以下の構造を持つ。\n+ texturesフォルダとその中に1つpngファイルが存在すれば、テクスチャパックとして認識される。\n+ また、最も簡単な構造のテクスチャパックとして[[exampleTexturePack>https://github.com/Bloxdy/texture-packs/tree/main/exampleTexturePack]]が公式から提供されている。\n+ [[DownGit>https://downgit.evecalm.com/ja/]]などのサイトを用いてダウンロードし、これを編集する形でテクスチャパックを作成しても良い。\n+ #clipboard{{\n+ └── 📁<texturePackName>\n+ ├── [[📁textures>#textures]]\n+ └── <textureName>.png\n+ ├── 📁skyBoxes\n+ └── 📁<skyBoxName>\n+ ├── nx.jpg\n+ ├── ny.jpg\n+ ├── nz.jpg\n+ ├── px.jpg\n+ ├── py.jpg\n+ └── pz.jpg\n+ ├── 📁models\n+ └── <modelName>.glb\n+ └── 📁css\n+ └── <cssFileName>.css\n+ }}\n+ **textures [#textures]\n+ 既存のテクスチャ名([[defaultテクスチャパック>https://github.com/Bloxdy/texture-packs/tree/main/default/textures]]を参照)と同じファイル名のpngファイルをフォルダに追加することで、テクスチャを上書きできる。\n+ 上書きはブロックの設置時の見た目や、インベントリ内でのアイテム/ブロックなどにも反映される。\n+ **skyBoxes [#skyBoxes]\n+ 利用可能なスカイボックス名(default,gloomy,interstellar,space_blue,space_lightblue,space_red,underwater,starry,space_red_2,space_white)のいずれかと同じ名前のフォルダを追加し、その中にnx,ny,nz,px,py,pzのpngファイルを追加することでスカイボックスを上書きできる。\n+ 推奨ツール: [[Optifine Sky Generator>https://skybox-generator.vercel.app/]]\n+ #null{{{\n+ *エラー [#errors]\n+ |エラー名|内容|h\n+ |checkFailed|This game's texture pack couldn't be loaded.|\n+ |externalUrlsNotAllowed|External image or resource URLs are not allowed, so keep every file inside the pack.|\n+ |cantApplyTitle|This game's texture pack can't be applied|\n+ |gamePackHasExternalUrls|It uses external image or resource URLs, which are not allowed.|\n+ |dropHere|Drop a texture pack folder or .zip here|\n+ |chooseZipInstructions|Load a texture pack from a .zip|\n+ |invalidPack|Choose a texture pack folder, or a .zip of one, holding only {{folders}} folders.|\n+ |invalidPackZip|Choose a .zip of a texture pack folder holding only {{folders}} folders.|\n+ |unknownFolder|{{name}} isn't a texture pack folder: a pack holds only {{folders}} folders.|\n+ |emptyPack|The texture pack's {{folders}} folders have nothing in them.|\n+ |zipTooBig|The texture pack is over {{megabytes}} MB unzipped.|\n+ |packTooBig|The texture pack is {{size}} MB, over the {{max}} MB limit.|\n+ }}}\n+ *トリビア [#trivia]\n+ どんなにテクスチャのpngファイルの解像度を上げても、ブロックとしては67x67の解像度が最大である。&br;ただし、チャットメッセージでのアイコンなどはこの限りではない。",
+    "isComment": false,
+    "_displayTitle": "テクスチャパック",
+    "_isComment": false
+  },
+  {
     "id": "3f9fb687a3",
     "title": "RecentDeleted",
     "url": "https://bloxd.wikiru.jp/?RecentDeleted",
