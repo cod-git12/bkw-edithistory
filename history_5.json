@@ -1,5 +1,15 @@
 [
   {
+    "id": "52fe6b058e",
+    "title": "MenuBar",
+    "url": "https://bloxd.wikiru.jp/?MenuBar",
+    "timestamp": "2026/12/23 17:23:23",
+    "diff": "- &size(20){''更新履歴を通知で受け取りたい？''};\n- &size(20){''[[ここをクリック>https://bkw-history.vercel.app]]''};\n+ &size(15){''[[更新通知を受け取ろう！>https://bkw-history.vercel.app]]''};",
+    "isComment": false,
+    "_displayTitle": "MenuBar",
+    "_isComment": false
+  },
+  {
     "id": "ae5475a8d1",
     "title": "テクスチャパック",
     "url": "https://bloxd.wikiru.jp/?%E3%83%86%E3%82%AF%E3%82%B9%E3%83%81%E3%83%A3%E3%83%91%E3%83%83%E3%82%AF",
