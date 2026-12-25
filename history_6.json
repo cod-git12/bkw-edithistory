@@ -1,5 +1,15 @@
 [
   {
+    "id": "d80f7f1bdb",
+    "title": "コード/API関数/getPlayerPartyWhenJoined",
+    "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FgetPlayerPartyWhenJoined",
+    "timestamp": "2026/12/25 17:34:46",
+    "diff": "- &aname(getPlayerPartyWhenJoined_return);Return: [[partyInfo>#getPlayerPartyWhenJoined_types_partyInfo]] | [[null>コード/型#null]]\n+ &aname(getPlayerPartyWhenJoined_return);Return: [[partyInfo>#getPlayerPartyWhenJoined_types_partyInfo]]((都合上wiki独自に作成した型です。)) | [[null>コード/型#null]]",
+    "isComment": false,
+    "_displayTitle": "コード/API関数/getPlayerPartyWhenJoined",
+    "_isComment": false
+  },
+  {
     "id": "ea40188660",
     "title": "コード/API関数/getPlayerPartyWhenJoined",
     "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FgetPlayerPartyWhenJoined",
