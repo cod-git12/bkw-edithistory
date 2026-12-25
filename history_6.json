@@ -1,5 +1,15 @@
 [
   {
+    "id": "b71ec84557",
+    "title": "コード/API関数/getBlockCoordinatesPlayerStandingOn",
+    "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FgetBlockCoordinatesPlayerStandingOn",
+    "timestamp": "2026/12/25 19:40:32",
+    "diff": "+ #navi(コード/API関数);\n+ #style(width:90%;align-items: left;display:flex;margin:0 auto;justify-content:left;gap:20px;background-color:#DBEAFE;padding:0px 20px;border-radius:10px;){{{\n+ #style(width:320px;text-align:center;){{\n+ &size(15){&aname(getBlockCoordinatesPlayerStandingOn){''getBlockCoordinatesPlayerStandingOn''};};&br;足場ブロック座標取得\n+ &fa(lg){truck}; &fa(lg){shoe-prints}; &fa(lg){cube};\n+ }}\n+ #style(width:500px;){{\n+ &aname(getBlockCoordinatesPlayerStandingOn_type);Type: &fa(color=#1E3A8A,lg){arrow-right-to-bracket};&color(#1E40AF){''入力''};\n+ &tag(API_入力,API_エンティティ,API_ブロック,API_ 座標);\n+ &aname(getBlockCoordinatesPlayerStandingOn_retu);Return: [[Pos>コード/型#Pos]][]\n+ }}\n+ }}}\n+ ***Desc [#getBlockCoordinatesPlayerStandingOn_desc]\n+ エンティティが立っているブロックの座標をリスト形式で取得\n+ 例えば、エンティティの中心が[0, 0, 0]の場合、この関数は[ [0, -1, 0], [-1, -1, 0], [0, -1, -1], [-1, -1, -1] ]を返す\n+ エンティティが1つのブロック上に立っている場合は[ [0, 0, 0] ]などを返す\n+ エンティティが宙に浮いている場合や実体((原文ではphysics bodyAudio。EntityやMeshEntityなどは実体を持たない。))を持たない場合、空配列を返す\n+ ***Args [#getBlockCoordinatesPlayerStandingOn_args]\n+ > &clipboard{api.getBlockCoordinatesPlayerStandingOn(playerId);};\n+ |順番|必須|引数名|説明|>|型|h\n+ |#1|◯|playerId|足元取得対象のエンティティID|[[EntityId>コード/型#EntityId]]|エンティティのID|\n+ ***Example1 [#getBlockCoordinatesPlayerStandingOn_ex1]\n+ >\n+ #code_x{{{\n+ }}}\n+ #navi(コード/API関数);",
+    "isComment": false,
+    "_displayTitle": "コード/API関数/getBlockCoordinatesPlayerStandingOn",
+    "_isComment": false
+  },
+  {
     "id": "d85f2e575a",
     "title": "コード/API関数/playerIsLoggedIn",
     "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FplayerIsLoggedIn",
