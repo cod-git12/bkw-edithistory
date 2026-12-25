@@ -1,5 +1,15 @@
 [
   {
+    "id": "be8cb0589f",
+    "title": "コード/API関数/playerIsInGame",
+    "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FplayerIsInGame",
+    "timestamp": "2026/12/25 17:53:45",
+    "diff": "- プレイヤーが現在ロビーにいるかどうか\n+ プレイヤーが現在ロビーにいるかどうかを取得",
+    "isComment": false,
+    "_displayTitle": "コード/API関数/playerIsInGame",
+    "_isComment": false
+  },
+  {
     "id": "faf0e4ecfa",
     "title": "コード/API関数/getNumPlayers",
     "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FgetNumPlayers",
