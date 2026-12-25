@@ -1,5 +1,15 @@
 [
   {
+    "id": "09f22307ac",
+    "title": "コード/API関数/getBlockCoordinatesPlayerStandingOn",
+    "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FgetBlockCoordinatesPlayerStandingOn",
+    "timestamp": "2026/12/25 20:41:44",
+    "diff": "- &aname(getBlockCoordinatesPlayerStandingOn_retu);Return: [[Pos>コード/型#Pos]][]((原文ではnumber[][]ですが、これにはPosがより適します。))\n+ &aname(getBlockCoordinatesPlayerStandingOn_return);Return: [[Pos[]>コード/型#Pos[]]]\n- エンティティが宙に浮いている場合や実体((原文ではphysics body。Audio EntityやMeshEntityなどは実体を持たない。))を持たない場合、空配列を返す\n+ エンティティが宙に浮いている場合や実体((原文ではphysics bodyAudio。EntityやMeshEntityなどは実体を持たない。))を持たない場合、空配列を返す\n+ ***Example2 [#getBlockCoordinatesPlayerStandingOn_ex2]\n+ > 足元のブロックのそれぞれを[[setBlock>コード/API関数/setBlock]]で空気に置き換え=破壊する。\n+ #code_x{{{\n+ api.getBlockCoordinatesPlayerStandingOn(myId).forEach(underBlockPos=>{\n+ api.setBlock(underBlockPos,\"Air\");\n+ })\n+ }}}",
+    "isComment": false,
+    "_displayTitle": "コード/API関数/getBlockCoordinatesPlayerStandingOn",
+    "_isComment": false
+  },
+  {
     "id": "55c361a2d7",
     "title": "コード/API関数/getBlockCoordinatesPlayerStandingOn",
     "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FgetBlockCoordinatesPlayerStandingOn",
