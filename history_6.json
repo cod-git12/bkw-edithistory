@@ -1,5 +1,15 @@
 [
   {
+    "id": "2daa235cfe",
+    "title": "コード/API関数/getBlockCoordinatesPlayerStandingOn",
+    "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FgetBlockCoordinatesPlayerStandingOn",
+    "timestamp": "2026/12/25 20:10:05",
+    "diff": "- &aname(getBlockCoordinatesPlayerStandingOn_retu);Return: [[Pos>コード/型#Pos]][]\n+ &aname(getBlockCoordinatesPlayerStandingOn_retu);Return: [[Pos>コード/型#Pos]][]((原文ではnumber[][]ですが、これにはPosがより適します。))\n- >\n+ > 足場のブロックの座標をログ出力。\n+ console.log(api.getBlockCoordinatesPlayerStandingOn(myId));",
+    "isComment": false,
+    "_displayTitle": "コード/API関数/getBlockCoordinatesPlayerStandingOn",
+    "_isComment": false
+  },
+  {
     "id": "b71ec84557",
     "title": "コード/API関数/getBlockCoordinatesPlayerStandingOn",
     "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FgetBlockCoordinatesPlayerStandingOn",
