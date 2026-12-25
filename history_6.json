@@ -1,5 +1,15 @@
 [
   {
+    "id": "5a5ff3fc66",
+    "title": "コード/API関数/getPlayerPartyWhenJoined",
+    "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FgetPlayerPartyWhenJoined",
+    "timestamp": "2026/12/25 17:19:40",
+    "diff": "+ #navi(コード/API関数);\n+ #style(width:90%;align-items: left;display:flex;margin:0 auto;justify-content:left;gap:20px;background-color:#DBEAFE;padding:0px 20px;border-radius:10px;){{{\n+ #style(width:320px;text-align:center;){{\n+ &size(15){&aname(getPlayerPartyWhenJoined){''getPlayerPartyWhenJoined''};};&br;参加時パーティー取得\n+ &fa(lg){users-rectangle}; &fa(lg){location-dot}; &fa(lg){tags};\n+ }}\n+ #style(width:500px;){{\n+ &aname(getPlayerPartyWhenJoined_type);Type: &fa(color=#1E3A8A,lg){arrow-right-to-bracket};&color(#1E40AF){''入力''};\n+ &tag(API_入力,API_プレイヤー);\n+ &aname(getPlayerPartyWhenJoined_return);Return: [[>コード/型#]]\n+ }}\n+ }}}\n+ ***Desc [#getPlayerPartyWhenJoined_desc]\n+ Returns the party that the player was in when they joined the game. The returned object contains the playerDbIds, as well\n+ as the playerIds if available, of the party leader and members.\n+ ***Args [#getPlayerPartyWhenJoined_args]\n+ > &clipboard{api.getPlayerPartyWhenJoined(playerId);};\n+ |順番|必須|引数名|説明|>|型|h\n+ |#1|◯|playerId|取得対象のプレイヤーID|[[PlayerId>コード/型#PlayerId]]|プレイヤーのID|\n+ ***Example1 [#getPlayerPartyWhenJoined_ex1]\n+ > パーティー情報を簡潔にログ出力する。\n+ #code_x{{{\n+ const party = api.getPlayerPartyWhenJoined(myId);\n+ if(party) {\n+ console.log(`Your party was #${party.partyCode}.\\nMembers were ${JSON.stringify(party.playerDbIds)}`)\n+ }else {\n+ console.log(`You didn't join any party.`)\n+ }\n+ }}}\n+ ***Types [#getPlayerPartyWhenJoined_types]\n+ : &aname(getPlayerPartyWhenJoined_types_partyInfo);partyInfo((都合上wiki独自に作成した型です。)) | パーティーの情報&br;{ partyCode: string; playerDbIds: PlayerDbId[] }\n+ #navi(コード/API関数);",
+    "isComment": false,
+    "_displayTitle": "コード/API関数/getPlayerPartyWhenJoined",
+    "_isComment": false
+  },
+  {
     "id": "33f651c5a8",
     "title": "コード/型",
     "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2F%E5%9E%8B",
