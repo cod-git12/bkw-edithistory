@@ -1,5 +1,15 @@
 [
   {
+    "id": "6aea7ed978",
+    "title": "コード/API関数/getBlockTypesPlayerStandingOn",
+    "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FgetBlockTypesPlayerStandingOn",
+    "timestamp": "2026/12/25 21:20:33",
+    "diff": "- 例えば、エンティティが4つの&attachref(アイテム一覧/Dirt.png,,50x50);[[土>アイテム/土]]の上に立っている場合、[\"Dirt\", \"Dirt\", \"Dirt\", \"Dirt\"]を返す\n+ 例えば、エンティティが4つの&attachref(アイテム一覧/Dirt.png,,15x15);[[土>アイテム/土]]の上に立っている場合、[\"Dirt\", \"Dirt\", \"Dirt\", \"Dirt\"]を返す",
+    "isComment": false,
+    "_displayTitle": "コード/API関数/getBlockTypesPlayerStandingOn",
+    "_isComment": false
+  },
+  {
     "id": "27444d994a",
     "title": "コード/API関数/getBlockCoordinatesPlayerStandingOn",
     "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FgetBlockCoordinatesPlayerStandingOn",
