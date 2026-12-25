@@ -1,5 +1,15 @@
 [
   {
+    "id": "faf0e4ecfa",
+    "title": "コード/API関数/getNumPlayers",
+    "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FgetNumPlayers",
+    "timestamp": "2026/12/25 17:47:35",
+    "diff": "+ #navi(コード/API関数);\n+ #style(width:90%;align-items: left;display:flex;margin:0 auto;justify-content:left;gap:20px;background-color:#DBEAFE;padding:0px 20px;border-radius:10px;){{{\n+ #style(width:320px;text-align:center;){{\n+ &size(15){&aname(getNumPlayers){''getNumPlayers''};};&br;プレイヤー数取得\n+ &fa(lg){stopwatch}; &fa(lg){user-group}; &fa(lg){square-poll-vertical};\n+ }}\n+ #style(width:500px;){{\n+ &aname(getNumPlayers_type);Type: &fa(color=#1E3A8A,lg){arrow-right-to-bracket};&color(#1E40AF){''入力''};\n+ &tag(API_入力,API_プレイヤー,API_ロビー);\n+ &aname(getNumPlayers_return);Return: [[number>コード/型#number]]\n+ }}\n+ }}}\n+ ***Desc [#getNumPlayers_desc]\n+ ロビー内のプレイヤーの数を取得\n+ ***Args [#getNumPlayers_args]\n+ > &clipboard{api.getNumPlayers();};\n+ 引数なし\n+ ***Example1 [#getNumPlayers_ex1]\n+ > ロビーの人数についてログ出力する。\n+ 1人のみの場合は自分一人だと伝える。\n+ #code_x{{{\n+ const pNum = api.getNumPlayers();\n+ if (pNum === 1) {\n+ console.log(\"You're the only player in this lobby.\");\n+ } else {\n+ console.log(`There are ${pNum} players in this lobby.`);\n+ }\n+ }}}\n+ #navi(コード/API関数);",
+    "isComment": false,
+    "_displayTitle": "コード/API関数/getNumPlayers",
+    "_isComment": false
+  },
+  {
     "id": "c2a3334ff4",
     "title": "コード/API関数/playerIsLoggedIn",
     "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FplayerIsLoggedIn",
