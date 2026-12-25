@@ -1,5 +1,15 @@
 [
   {
+    "id": "d85f2e575a",
+    "title": "コード/API関数/playerIsLoggedIn",
+    "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FplayerIsLoggedIn",
+    "timestamp": "2026/12/25 17:56:23",
+    "diff": "- |#1|◯|playerId|ログインを確認対象のプレイヤーID|[[PlayerId>コード/型#PlayerId]]|プレイヤーのID|\n+ |#1|◯|playerId|ログイン確認対象のプレイヤーID|[[PlayerId>コード/型#PlayerId]]|プレイヤーのID|",
+    "isComment": false,
+    "_displayTitle": "コード/API関数/playerIsLoggedIn",
+    "_isComment": false
+  },
+  {
     "id": "be8cb0589f",
     "title": "コード/API関数/playerIsInGame",
     "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FplayerIsInGame",
