@@ -1,5 +1,15 @@
 [
   {
+    "id": "ea40188660",
+    "title": "コード/API関数/getPlayerPartyWhenJoined",
+    "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FgetPlayerPartyWhenJoined",
+    "timestamp": "2026/12/25 17:32:26",
+    "diff": "- Returns the party that the player was in when they joined the game. The returned object contains the playerDbIds, as well\n- as the playerIds if available, of the party leader and members.\n+ プレイヤーがロビーに参加した際に所属していたパーティを返します。\n+ %%返されるオブジェクトには、パーティリーダーとメンバーのplayerDbIds、playerIds(利用可能な場合)が含まれます。%%playerIdsが含まれると型定義に矛盾するため、この説明は不正だと考えられる。",
+    "isComment": false,
+    "_displayTitle": "コード/API関数/getPlayerPartyWhenJoined",
+    "_isComment": false
+  },
+  {
     "id": "5a5ff3fc66",
     "title": "コード/API関数/getPlayerPartyWhenJoined",
     "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FgetPlayerPartyWhenJoined",
