@@ -1,5 +1,15 @@
 [
   {
+    "id": "27444d994a",
+    "title": "コード/API関数/getBlockCoordinatesPlayerStandingOn",
+    "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FgetBlockCoordinatesPlayerStandingOn",
+    "timestamp": "2026/12/25 21:14:54",
+    "diff": "- エンティティが宙に浮いている場合や実体((原文ではphysics bodyAudio。EntityやMeshEntityなどは実体を持たない。))を持たない場合、空配列を返す\n+ エンティティが宙に浮いている場合や実体((原文ではphysics body。Audio EntityやMeshEntityなどは実体を持たない。))を持たない場合、空配列を返す",
+    "isComment": false,
+    "_displayTitle": "コード/API関数/getBlockCoordinatesPlayerStandingOn",
+    "_isComment": false
+  },
+  {
     "id": "0537cd8963",
     "title": "コード/API関数/getBlockCoordinatesPlayerStandingOn",
     "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FgetBlockCoordinatesPlayerStandingOn",
