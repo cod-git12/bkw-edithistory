@@ -1,5 +1,15 @@
 [
   {
+    "id": "c2a3334ff4",
+    "title": "コード/API関数/playerIsLoggedIn",
+    "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FplayerIsLoggedIn",
+    "timestamp": "2026/12/25 17:44:23",
+    "diff": "- console.log(api.playerIsLoggedIn(myId) ? \"ログイン済み\" : \"未ログイン/ゲスト状態\");\n+ console.log(api.playerIsLoggedIn(myId) ? \"Logged in\" : \"Not logged in / Guest status\");",
+    "isComment": false,
+    "_displayTitle": "コード/API関数/playerIsLoggedIn",
+    "_isComment": false
+  },
+  {
     "id": "d80f7f1bdb",
     "title": "コード/API関数/getPlayerPartyWhenJoined",
     "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FgetPlayerPartyWhenJoined",
