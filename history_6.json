@@ -1,5 +1,15 @@
 [
   {
+    "id": "421151bede",
+    "title": "コード/API関数/applyHealthChange",
+    "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FapplyHealthChange",
+    "timestamp": "2026/12/26 18:44:44",
+    "diff": "+ #navi(コード/API関数);\n+ #style(width:90%;align-items: left;display:flex;margin:0 auto;justify-content:left;gap:20px;background-color:#DCFCE7;padding:0px 20px;border-radius:10px;){{{\n+ #style(width:320px;text-align:center;){{\n+ &size(15){&aname(applyHealthChange){''applyHealthChange''};};&br;HP変更\n+ &fa(lg){cat}; &fa(lg){heart-pulse}; &fa(lg){plus-minus};\n+ }}\n+ #style(width:500px;){{\n+ &aname(applyHealthChange_type);Type: &fa(color=#38A169,lg){arrow-right-from-bracket};&color(#2F855A){''出力''};\n+ &tag(API_出力,API_生命体,API_HP);\n+ &aname(applyHealthChange_return);Return: [[boolean>コード/型#boolean]] 生命体が殺害されたか\n+ }}\n+ }}}\n+ ***Desc [#applyHealthChange_desc]\n+ ***Args [#applyHealthChange_args]\n+ > &clipboard{api.applyHealthChange(lifeformId, changeAmount, whoDidDamage?, broadcastLifeformHurt?);};\n+ |順番|必須|引数名|説明|>|型|h\n+ |#1|◯|lifeformId|HP変更対象の生命体ID|[[LifeformId>コード/型#LifeformId]]|生命体のID|\n+ |#2|◯|changeAmount|変更量の整数。正の値は生命体のHPを増やし、&br;負の値は生命体のシールド値、HPを減らす。|[[number>コード/型#number]]|数値|\n+ |#3|✕|whoDidDamage|攻撃者&br;他プレイヤーによるダメージとする場合の任意設定|[[LifeformId>コード/型#LifeformId]]&br; &#124; { lifeformId: [[LifeformId>コード/型#LifeformId]]; withItem: [[string>コード/型#string]] }||\n+ |#4|✕|broadcastLifeformHurt|生命体の被ダメージを演出((攻撃者へのヒットマーカーの表示、攻撃音、赤く染まるなど))するか|[[boolean>コード/型#boolean]]|真偽値|\n+ ***Example1 [#applyHealthChange_ex1]\n+ > コードブロック実行者のHPを自分の木の剣で-10変更する、つまり10ダメージ与える。\n+ #code_x{{{\n+ api.applyHealthChange(myId, -10, {lifeformId:myId,withItem:\"Wood Sword\"});\n+ }}}\n+ ***Example2 [#applyHealthChange_ex2]\n+ > ロビー内のモブ1体にダメージを与える。\n+ 被ダメージ演出あり\n+ #code_x{{{\n+ const mId = api.getMobIds()[0];\n+ if(mId){\n+ api.applyHealthChange(mId,-50,{lifeformId:myId,withItem:\"Code Block\"},true)\n+ }else {\n+ console.log(\"No mobs...\");\n+ }\n+ }}}\n+ #navi(コード/API関数);",
+    "isComment": false,
+    "_displayTitle": "コード/API関数/applyHealthChange",
+    "_isComment": false
+  },
+  {
     "id": "eb423bf9db",
     "title": "コード/API関数/setHealth",
     "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FsetHealth",
