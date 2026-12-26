@@ -1,5 +1,15 @@
 [
   {
+    "id": "b155eb78ee",
+    "title": "コード/API関数一覧",
+    "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%E4%B8%80%E8%A6%A7",
+    "timestamp": "2026/12/26 20:34:17",
+    "diff": "+ ガチャを作りたいのですが乱数を作るコードとかありませんか？ -- Skrfbk &new{2026-12-26 (土) 20:34:17};",
+    "isComment": true,
+    "_displayTitle": "コード/API関数一覧",
+    "_isComment": true
+  },
+  {
     "id": "421151bede",
     "title": "コード/API関数/applyHealthChange",
     "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FapplyHealthChange",
