@@ -1,5 +1,15 @@
 [
   {
+    "id": "935bb11c97",
+    "title": "コード/API関数/getShieldAmount",
+    "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FgetShieldAmount",
+    "timestamp": "2026/12/26 9:53:31",
+    "diff": "+ #navi(コード/API関数);\n+ #style(width:90%;align-items: left;display:flex;margin:0 auto;justify-content:left;gap:20px;background-color:#DBEAFE;padding:0px 20px;border-radius:10px;){{{\n+ #style(width:320px;text-align:center;){{\n+ &size(15){&aname(getShieldAmount){''getShieldAmount''};};&br;シールド値取得\n+ &fa(lg){cat}; &fa(lg){shield-heart}; &fa(lg){magnifying-glass-chart};\n+ }}\n+ #style(width:500px;){{\n+ &aname(getShieldAmount_type);Type: &fa(color=#1E3A8A,lg){arrow-right-to-bracket};&color(#1E40AF){''入力''};\n+ &tag(API_入力,API_生命体,API_体力);\n+ &aname(getShieldAmount_return);Return: [[number>コード/型#number]]\n+ }}\n+ }}}\n+ ***Desc [#getShieldAmount_desc]\n+ エンティティの現在のシールド値((&attachref(アイテム一覧/Corn.png,,15x15);[[コーン>アイテム/コーン]]などで得られる、先に消費される黄色のHP))を取得\n+ ***Args [#getShieldAmount_args]\n+ > &clipboard{api.getShieldAmount(lifeformId);};\n+ |順番|必須|引数名|説明|>|型|h\n+ |#1|◯|lifeformId|取得対象の生命体ID|[[LifeformId>コード/型#LifeformId]]((原文ではEntityIdですが、実際は生命体にしか作用しないため、こちらがより適します。))|生命体のID|\n+ ***Example1 [#getShieldAmount_ex1]\n+ > コードブロック実行者のシールド値をログ出力。\n+ #code_x{{{\n+ const shieldAmt = api.getShieldAmount(myId);\n+ if (shieldAmt === 0) {\n+ console.log(\"You have no shield.\");\n+ } else {\n+ console.log(`Your shield is ${shieldAmt}.`);\n+ }\n+ }}}\n+ #navi(コード/API関数);",
+    "isComment": false,
+    "_displayTitle": "コード/API関数/getShieldAmount",
+    "_isComment": false
+  },
+  {
     "id": "0d177713ec",
     "title": "コード/API関数/showShopTutorial",
     "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FshowShopTutorial",
