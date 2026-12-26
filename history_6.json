@@ -1,5 +1,15 @@
 [
   {
+    "id": "2252eb2e16",
+    "title": "コード/API関数/getHealth",
+    "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FgetHealth",
+    "timestamp": "2026/12/26 12:25:43",
+    "diff": "+ #navi(コード/API関数);\n+ #style(width:90%;align-items: left;display:flex;margin:0 auto;justify-content:left;gap:20px;background-color:#DBEAFE;padding:0px 20px;border-radius:10px;){{{\n+ #style(width:320px;text-align:center;){{\n+ &size(15){&aname(getHealth){''getHealth''};};&br;HP取得\n+ &fa(lg){cat}; &fa(lg){heart}; &fa(lg){stethoscope};\n+ }}\n+ #style(width:500px;){{\n+ &aname(getHealth_type);Type: &fa(color=#1E3A8A,lg){arrow-right-to-bracket};&color(#1E40AF){''入力''};\n+ &tag(API_入力,API_生命体,API_体力);\n+ &aname(getHealth_return);Return: [[number>コード/型#number]]\n+ }}\n+ }}}\n+ ***Desc [#getHealth_desc]\n+ 生命体の現在の体力、HPを取得\n+ ***Args [#getHealth_args]\n+ > &clipboard{api.getHealth(lifeformId);};\n+ |順番|必須|引数名|説明|>|型|h\n+ |#1|◯|lifeformId|HP取得対象の生命体ID|[[LifeformId>コード/型#LifeformId]]((原文ではPlayerIdですが、モブなどにも有効なため、生命体がより適します。))|生命体のID|\n+ ***Example1 [#getHealth_ex1]\n+ > コードブロック実行者のHPをログ出力。\n+ #code_x{{{\n+ const myHp = api.getHealth(myId);\n+ if(myHp == null) {\n+ console.log(\"You aren't survival mode. You don't have HP.\")\n+ }else {\n+ console.log(`Your HP is ${myHp}`)\n+ }\n+ }}}\n+ #navi(コード/API関数);",
+    "isComment": false,
+    "_displayTitle": "コード/API関数/getHealth",
+    "_isComment": false
+  },
+  {
     "id": "696e11c485",
     "title": "コード/API関数/getShieldAmount",
     "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FgetShieldAmount",
