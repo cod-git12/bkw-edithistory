@@ -1,5 +1,15 @@
 [
   {
+    "id": "696e11c485",
+    "title": "コード/API関数/getShieldAmount",
+    "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FgetShieldAmount",
+    "timestamp": "2026/12/26 12:16:06",
+    "diff": "- エンティティの現在のシールド値((&attachref(アイテム一覧/Corn.png,,15x15);[[コーン>アイテム/コーン]]などで得られる、先に消費される黄色のHP))を取得\n+ 生命体の現在のシールド値((&attachref(アイテム一覧/Corn.png,,15x15);[[コーン>アイテム/コーン]]などで得られる、先に消費される黄色のHP))を取得",
+    "isComment": false,
+    "_displayTitle": "コード/API関数/getShieldAmount",
+    "_isComment": false
+  },
+  {
     "id": "2c3ad82364",
     "title": "コード/API関数/setShieldAmount",
     "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FsetShieldAmount",
