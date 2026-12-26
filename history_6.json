@@ -1,5 +1,15 @@
 [
   {
+    "id": "add9c86d9e",
+    "title": "コード/API関数/showShopTutorial",
+    "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FshowShopTutorial",
+    "timestamp": "2026/12/26 9:31:53",
+    "diff": "- &attachref(./shopTutorial.png,,200x);\n+ &attachref(./shopTutorial.png,,200x);ホットバーの上の「SHOP B」と、右の&fa(lg){cart-shopping};への指のアイコンが表示される。",
+    "isComment": false,
+    "_displayTitle": "コード/API関数/showShopTutorial",
+    "_isComment": false
+  },
+  {
     "id": "efe3cc2951",
     "title": "コード/API関数/showShopTutorial",
     "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FshowShopTutorial",
