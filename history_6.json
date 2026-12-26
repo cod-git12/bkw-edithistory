@@ -1,5 +1,15 @@
 [
   {
+    "id": "ca71899c78",
+    "title": "コード/API関数/setShieldAmount",
+    "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FsetShieldAmount",
+    "timestamp": "2026/12/26 10:03:37",
+    "diff": "+ #navi(コード/API関数);\n+ #style(width:90%;align-items: left;display:flex;margin:0 auto;justify-content:left;gap:20px;background-color:#DBEAFE;padding:0px 20px;border-radius:10px;){{{\n+ #style(width:320px;text-align:center;){{\n+ &size(15){&aname(setShieldAmount){''setShieldAmount''};};&br;シールド値取得\n+ &fa(lg){cat}; &fa(lg){shield-heart}; &fa(lg){sliders};\n+ }}\n+ #style(width:500px;){{\n+ &aname(setShieldAmount_type);Type: &fa(color=#1E3A8A,lg){arrow-right-to-bracket};&color(#1E40AF){''入力''};\n+ &tag(API_入力,API_生命体,API_体力);\n+ &aname(setShieldAmount_return);Return: なし\n+ }}\n+ }}}\n+ ***Desc [#setShieldAmount_desc]\n+ 生命体の現在のシールド値((&attachref(アイテム一覧/Corn.png,,15x15);[[コーン>アイテム/コーン]]などで得られる、先に消費される黄色のHP))を設定\n+ ***Args [#setShieldAmount_args]\n+ > &clipboard{api.setShieldAmount(lifeformId, newShieldAmount);};\n+ |順番|必須|引数名|説明|>|型|h\n+ |#1|◯|lifeformId|設定対象の生命体ID|[[LifeformId>コード/型#LifeformId]]|生命体のID|\n+ |#2|◯|newShieldAmount|設定するシールド値&br;0以上の整数で有限値|[[number>コード/型#number]]|数値|\n+ ***Example1 [#setShieldAmount_ex1]\n+ > コードブロック実行者に100シールドを与える。\n+ #code_x{{{\n+ api.setShieldAmount(myId, 100);\n+ }}}\n+ ***Example2 [#setShieldAmount_ex2]\n+ > シールドを現在から10増やす。\n+ #code_x{{{\n+ const beforeShieldAmt = api.getShieldAmount(myId);\n+ api.setShieldAmount(myId,beforeShieldAmt+10);\n+ }}}\n+ #navi(コード/API関数);",
+    "isComment": false,
+    "_displayTitle": "コード/API関数/setShieldAmount",
+    "_isComment": false
+  },
+  {
     "id": "935bb11c97",
     "title": "コード/API関数/getShieldAmount",
     "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FgetShieldAmount",
