@@ -1,5 +1,15 @@
 [
   {
+    "id": "a0c54b320f",
+    "title": "コード/API関数/applyMeleeHit",
+    "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FapplyMeleeHit",
+    "timestamp": "2026/12/26 20:43:15",
+    "diff": "+ #navi(コード/API関数);\n+ #style(width:90%;align-items: left;display:flex;margin:0 auto;justify-content:left;gap:20px;background-color:#DCFCE7;padding:0px 20px;border-radius:10px;){{{\n+ #style(width:320px;text-align:center;){{\n+ &size(15){&aname(applyMeleeHit){''applyMeleeHit''};};&br;近接攻撃適用\n+ &fa(lg){cat}; &fa(lg){hand-fist}; &fa(lg){user};\n+ }}\n+ #style(width:500px;){{\n+ &aname(applyMeleeHit_type);Type: &fa(color=#38A169,lg){arrow-right-from-bracket};&color(#2F855A){''出力''};\n+ &tag(API_出力,API_生命体,API_体力,API_ 攻撃);\n+ &aname(applyMeleeHit_return);Return: [[boolean>コード/型#boolean]] 生命体が傷ついたか((無敵時間やクリエイティブモードなどでは傷つかずfalseとなる))\n+ }}\n+ }}}\n+ ***Desc [#applyMeleeHit_desc]\n+ hittingEIdがhitEIdを殴ったようにする\n+ ***Args [#applyMeleeHit_args]\n+ > &clipboard{api.applyMeleeHit(hittingEId, hitEId, dirFacing, bodyPartHit?, overrides?);};\n+ |順番|必須|引数名|説明|>|型|h\n+ |#1|◯|hittingEId|攻撃者の生命体ID|[[LifeformId>コード/型#LifeformId]]|生命体のID|\n+ |#2|◯|hitEId|被害者の生命体ID|[[LifeformId>コード/型#LifeformId]]|生命体のID|\n+ |#3|◯|dirFacing|攻撃の方向&br;普段の攻撃では攻撃者の向いている向き(([[getPlayerFacingInfo>コード/API関数/getPlayerFacingInfo]].dir))となる|[[number>コード/型#number]][]|数値の配列|\n+ |#4|✕|bodyPartHit|ヒット部位|[[LifeformBodyPart>コード/型#LifeformBodyPart]] &#124; [[null>コード/型#null]]||\n+ |#5|✕|overrides|上書き|{ damage?: number &#124; null; heldItemName?: string &#124; null; horizontalKbMultiplier?: number; verticalKbMultiplier?: number; }||\n+ ***Example1 [#applyMeleeHit_ex1]\n+ > 自分自身への攻撃を試み、結果をログ出力する。\n+ #code_x{{{\n+ const hitResult = api.applyMeleeHit(myId,myId,[0,0,0],\"Head\");\n+ console.log(`Your hit ${hitResult ? \"succeeded\" : \"failed\"}.`);\n+ }}}\n+ ***Example2 [#applyMeleeHit_ex2]\n+ > 10回自分自身への攻撃を試み、成功回数をログ出力する。\n+ 連打すると無敵時間により成功回数が減る。\n+ また、クリエイティブモードなどでは必ず失敗する。\n+ Attack Speedの[[エンチャント]]を増やすことで成功回数が増える。\n+ #code_x{{{\n+ const attacks = 10;\n+ let successCounts = 0;\n+ for(let i =0; i <attacks; i++) {\n+ if(api.applyMeleeHit(myId,myId,[0,0,0],\"Head\")) successCounts++;\n+ }\n+ console.log(`The attacks succeeded ${successCounts} times, failed ${attacks -successCounts} times.`)\n+ }}}\n+ #navi(コード/API関数);",
+    "isComment": false,
+    "_displayTitle": "コード/API関数/applyMeleeHit",
+    "_isComment": false
+  },
+  {
     "id": "298f318ba3",
     "title": "コード/型",
     "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2F%E5%9E%8B",
