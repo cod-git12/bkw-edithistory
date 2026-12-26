@@ -1,5 +1,15 @@
 [
   {
+    "id": "a2154411d5",
+    "title": "コード/API関数/showShopTutorial",
+    "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FshowShopTutorial",
+    "timestamp": "2026/12/26 9:28:05",
+    "diff": "+ #navi(コード/API関数);\n+ #style(width:90%;align-items: left;display:flex;margin:0 auto;justify-content:left;gap:20px;background-color:#DCFCE7;padding:0px 20px;border-radius:10px;){{{\n+ #style(width:320px;text-align:center;){{\n+ &size(15){&aname(showShopTutorial){''showShopTutorial''};};&br;ショップ導入表示\n+ &fa(lg){bell}; &fa(lg){user}; &fa(lg){cart-shopping};\n+ }}\n+ #style(width:500px;){{\n+ &aname(showShopTutorial_type);Type: &fa(color=#38A169,lg){arrow-right-from-bracket};&color(#2F855A){''出力''};\n+ &tag(API_出力,API_プレイヤー,API_演出,API_ UI);\n+ &aname(showShopTutorial_return);Return: なし\n+ }}\n+ }}}\n+ ***Desc [#showShopTutorial_desc]\n+ プレイヤーにショップ導入/チュートリアルを表示\n+ 対象がいずれかのロビーで一度でもこれを見たことがある場合、表示されない\n+ &attachfref(./shopTutorial.png,,200x);\n+ ***Args [#showShopTutorial_args]\n+ > &clipboard{api.showShopTutorial(playerId);};\n+ |順番|必須|引数名|説明|>|型|h\n+ |#1|◯|playerId|表示対象のプレイヤーID|[[PlayerId>コード/型#PlayerId]]|プレイヤーのID|\n+ ***Example1 [#showShopTutorial_ex1]\n+ > コードブロック実行者にショップ導入を表示する。\n+ 既に見ている場合は表示されない。\n+ #code_x{{{\n+ api.showShopTutorial(myId);\n+ }}}\n+ #navi(コード/API関数);",
+    "isComment": false,
+    "_displayTitle": "コード/API関数/showShopTutorial",
+    "_isComment": false
+  },
+  {
     "id": "bf03f404c3",
     "title": "ゲームモード/コンテインメントブリーチ",
     "url": "https://bloxd.wikiru.jp/?%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%A2%E3%83%BC%E3%83%89%2F%E3%82%B3%E3%83%B3%E3%83%86%E3%82%A4%E3%83%B3%E3%83%A1%E3%83%B3%E3%83%88%E3%83%96%E3%83%AA%E3%83%BC%E3%83%81",
