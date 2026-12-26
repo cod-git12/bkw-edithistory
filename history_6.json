@@ -1,5 +1,15 @@
 [
   {
+    "id": "2c3ad82364",
+    "title": "コード/API関数/setShieldAmount",
+    "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FsetShieldAmount",
+    "timestamp": "2026/12/26 10:26:10",
+    "diff": "- &size(15){&aname(setShieldAmount){''setShieldAmount''};};&br;シールド値取得\n+ &size(15){&aname(setShieldAmount){''setShieldAmount''};};&br;シールド値設定",
+    "isComment": false,
+    "_displayTitle": "コード/API関数/setShieldAmount",
+    "_isComment": false
+  },
+  {
     "id": "53bd2edcd5",
     "title": "コード/API関数/setShieldAmount",
     "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FsetShieldAmount",
