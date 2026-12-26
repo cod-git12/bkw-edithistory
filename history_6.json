@@ -1,5 +1,15 @@
 [
   {
+    "id": "01fe8bee57",
+    "title": "コード/API関数/setHealth",
+    "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FsetHealth",
+    "timestamp": "2026/12/26 12:59:50",
+    "diff": "+ #navi(コード/API関数);\n+ #style(width:90%;align-items: left;display:flex;margin:0 auto;justify-content:left;gap:20px;background-color:#DCFCE7;padding:0px 20px;border-radius:10px;){{{\n+ #style(width:320px;text-align:center;){{\n+ &size(15){&aname(setHealth){''setHealth''};};&br;HP設定\n+ &fa(lg){cat}; &fa(lg){heart}; &fa(lg){vial};\n+ }}\n+ #style(width:500px;){{\n+ &aname(setHealth_type);Type: &fa(color=#38A169,lg){arrow-right-from-bracket};&color(#2F855A){''出力''};\n+ &tag(API_出力,API_生命体,API_体力);\n+ &aname(setHealth_return);Return: [[boolean>コード/型#boolean]] この変更で生命体が死亡したかどうか\n+ }}\n+ }}}\n+ ***Desc [#setHealth_desc]\n+ 生命体の現在の体力、HPを設定\n+ 現在の最大HP以上の値にしたい場合、オプションincreaseMaxHealthIfNeededをtrueにする必要がある\n+ ***Args [#setHealth_args]\n+ > &clipboard{api.setHealth(entityId, newHealth, whoDidDamage?, increaseMaxHealthIfNeeded?);};\n+ |順番|必須|引数名|説明|>|型|h\n+ |#1|◯|lifeformId|HP設定対象の|[[LifeformId>コード/型#LifeformId]]((原文ではEntityIdですが、ドロップアイテムなどのエンティティに体力を設定できないことを考慮すると、LifeformIdがより適します。))|生命体のID|\n+ |#2|◯|newHealth|HPの設定値&br;nullでプレイヤーにHPを持たせない((攻撃を受けない。アイテムを引き出したり飛行できない点を除けばクリエイティブモードに近い。))ことができる。|[[number>コード/型#number]] &#124; [[null>コード/型#null]]|数値またはnull|\n+ |#3|✕|whoDidDamage|攻撃者|[[LifeformId>コード/型#LifeformId]] &#124; { lifeformId: [[LifeformId>コード/型#LifeformId]]; withItem: [[string>コード/型#string]] }||\n+ |#4|✕|increaseMaxHealthIfNeeded|最大体力を必要時に増やすか|[[boolean>コード/型#boolean]]|真偽値|\n+ ***Example1 [#setHealth_ex1]\n+ > コードブロック実行者にHPを持たせないようにする。\n+ #code_x{{{\n+ api.setHealth(myId,null);\n+ }}}\n+ ***Example2 [#setHealth_ex2]\n+ > コードブロック実行者のHPを0に設定、死亡させる。\n+ ダメージの内訳は自分で自分をコードブロックで攻撃したとなる。\n+ #code_x{{{\n+ api.setHealth(myId,0,{lifeformId:myId,withItem:\"Code Block\"});\n+ }}}\n+ #navi(コード/API関数);",
+    "isComment": false,
+    "_displayTitle": "コード/API関数/setHealth",
+    "_isComment": false
+  },
+  {
     "id": "2252eb2e16",
     "title": "コード/API関数/getHealth",
     "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FgetHealth",
