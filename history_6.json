@@ -1,5 +1,15 @@
 [
   {
+    "id": "53bd2edcd5",
+    "title": "コード/API関数/setShieldAmount",
+    "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FsetShieldAmount",
+    "timestamp": "2026/12/26 10:15:30",
+    "diff": "- #style(width:90%;align-items: left;display:flex;margin:0 auto;justify-content:left;gap:20px;background-color:#DBEAFE;padding:0px 20px;border-radius:10px;){{{\n+ #style(width:90%;align-items: left;display:flex;margin:0 auto;justify-content:left;gap:20px;background-color:#DCFCE7;padding:0px 20px;border-radius:10px;){{{\n- &aname(setShieldAmount_type);Type: &fa(color=#1E3A8A,lg){arrow-right-to-bracket};&color(#1E40AF){''入力''};\n- &tag(API_入力,API_生命体,API_体力);\n+ &aname(setShieldAmount_type);Type: &fa(color=#38A169,lg){arrow-right-from-bracket};&color(#2F855A){''出力''};\n+ &tag(API_出力,API_生命体,API_体力);",
+    "isComment": false,
+    "_displayTitle": "コード/API関数/setShieldAmount",
+    "_isComment": false
+  },
+  {
     "id": "f93369e534",
     "title": "コード/API関数/setShieldAmount",
     "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FsetShieldAmount",
