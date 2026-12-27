@@ -1,5 +1,15 @@
 [
   {
+    "id": "1dcb7bfde5",
+    "title": "コード/API関数/broadcastMessage",
+    "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FbroadcastMessage",
+    "timestamp": "2026/12/27 20:56:36",
+    "diff": "+ #navi(コード/API関数);\n+ #style(width:90%;align-items: left;display:flex;margin:0 auto;justify-content:left;gap:20px;background-color:#DCFCE7;padding:0px 20px;border-radius:10px;){{{\n+ #style(width:320px;text-align:center;){{\n+ &size(15){&aname(broadcastMessage){''broadcastMessage''};};&br;メッセージ放送\n+ &fa(lg){bullhorn}; &fa(lg){tower-broadcast}; &fa(lg){users};\n+ }}\n+ #style(width:500px;){{\n+ &aname(broadcastMessage_type);Type: &fa(color=#38A169,lg){arrow-right-from-bracket};&color(#2F855A){''出力''};\n+ &tag(API_出力,API_プレイヤー,API_メッセージ,API_ 演出);\n+ &aname(broadcastMessage_return);Return: なし\n+ }}\n+ }}}\n+ ***Desc [#broadcastMessage_desc]\n+ 全員にメッセージを送信\n+ ***Args [#broadcastMessage_args]\n+ > &clipboard{api.broadcastMessage(message, style?);};\n+ |順番|必須|引数名|説明|>|型|h\n+ |#1|◯|message|メッセージの内容&br;CustomTextStylingが利用可能|[[string | CustomTextStyling>コード/型#string | CustomTextStyling]]||\n+ |#2|✕|style|任意のスタイル引数&br;メッセージの色や大きさなどの値を設定可能&br;messageで文字列ではなくCustomTextStylingを使用した場合、これは無視される|{ fontWeight?: [[number>コード/型#number]] &#124; [[string>コード/型#string]]; color?: [[string>コード/型#string]]; colour?: [[string>コード/型#string]] }||\n+ ***Example1 [#broadcastMessage_ex1]\n+ > ロビーの全員に「Hello」というオレンジの太字のメッセージを送信する。\n+ colour設定はcolor設定がより優先されるため無視される。\n+ #code_x{{{\n+ api.broadcastMessage(\"Hello\",{fontWeight: \"10rem\",color:\"#F9AF35\",colour:\"#F28101\"});\n+ }}}\n+ #navi(コード/API関数);",
+    "isComment": false,
+    "_displayTitle": "コード/API関数/broadcastMessage",
+    "_isComment": false
+  },
+  {
     "id": "de10514aab",
     "title": "コード/型",
     "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2F%E5%9E%8B",
