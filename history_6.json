@@ -1,5 +1,25 @@
 [
   {
+    "id": "1f1e2ce545",
+    "title": "コード/API関数/getCurrentKillstreak",
+    "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FgetCurrentKillstreak",
+    "timestamp": "2026/12/27 17:10:02",
+    "diff": "- &tag(API_入力,API_連続キル数);\n+ &tag(API_入力,API_プレイヤー,API_連続キル数);",
+    "isComment": false,
+    "_displayTitle": "コード/API関数/getCurrentKillstreak",
+    "_isComment": false
+  },
+  {
+    "id": "515a6b2f9a",
+    "title": "コード/API関数/clearKillstreak",
+    "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FclearKillstreak",
+    "timestamp": "2026/12/27 17:10:11",
+    "diff": "- &tag(API_出力,API_連続キル数);\n+ &tag(API_出力,API_プレイヤー,API_連続キル数);",
+    "isComment": false,
+    "_displayTitle": "コード/API関数/clearKillstreak",
+    "_isComment": false
+  },
+  {
     "id": "d2e42a30d3",
     "title": "コード/API関数/forceRespawn",
     "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FforceRespawn",
