@@ -1,5 +1,15 @@
 [
   {
+    "id": "f72bb95c6b",
+    "title": "コード/API関数/clearKillstreak",
+    "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FclearKillstreak",
+    "timestamp": "2026/12/27 17:06:41",
+    "diff": "+ #navi(コード/API関数);\n+ #style(width:90%;align-items: left;display:flex;margin:0 auto;justify-content:left;gap:20px;background-color:#DCFCE7;padding:0px 20px;border-radius:10px;){{{\n+ #style(width:320px;text-align:center;){{\n+ &size(15){&aname(clearKillstreak){''clearKillstreak''};};&br;連続キル数リセット\n+ &fa(lg){person-falling-burst}; &fa(lg){clock-rotate-left}; &fa(lg){trash};\n+ }}\n+ #style(width:500px;){{\n+ &aname(clearKillstreak_type);Type: &fa(color=#38A169,lg){arrow-right-from-bracket};&color(#2F855A){''出力''};\n+ &tag(API_出力,API_連続キル数);\n+ &aname(clearKillstreak_return);Return: なし\n+ }}\n+ }}}\n+ ***Desc [#clearKillstreak_desc]\n+ プレイヤーの現在の連続キル数をリセットする\n+ ***Args [#clearKillstreak_args]\n+ > &clipboard{api.clearKillstreak(playerId);};\n+ |順番|必須|引数名|説明|>|型|h\n+ |#1|◯|playerId|連続キル数リセット対象のプレイヤーID|[[PlayerId>コード/型#PlayerId]]|プレイヤーのID|\n+ ***Example1 [#clearKillstreak_ex1]\n+ > コードブロック実行者の連続キル数をリセット、0にする。\n+ #code_x{{{\n+ api.clearKillstreak(myId);\n+ }}}\n+ #navi(コード/API関数);",
+    "isComment": false,
+    "_displayTitle": "コード/API関数/clearKillstreak",
+    "_isComment": false
+  },
+  {
     "id": "c31a0ef019",
     "title": "コード/API関数/getCurrentKillstreak",
     "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FgetCurrentKillstreak",
