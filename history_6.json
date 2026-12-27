@@ -1,5 +1,15 @@
 [
   {
+    "id": "8bae6110a1",
+    "title": "コード/API関数/createEnchantmentAttributesForItem",
+    "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FcreateEnchantmentAttributesForItem",
+    "timestamp": "2026/12/27 14:20:33",
+    "diff": "+ #navi(コード/API関数);\n+ #style(width:90%;align-items: left;display:flex;margin:0 auto;justify-content:left;gap:20px;background-color:#DBEAFE;padding:0px 20px;border-radius:10px;){{{\n+ #style(width:320px;text-align:center;){{\n+ &size(15){&aname(createEnchantmentAttributesForItem){''createEnchantmentAttributesForItem''};};&br;エンチャント抽選\n+ &fa(lg){dice}; &fa(lg){wand-magic-sparkles}; &fa(lg){square-poll-horizontal};\n+ }}\n+ #style(width:500px;){{\n+ &aname(createEnchantmentAttributesForItem_type);Type: &fa(color=#1E3A8A,lg){arrow-right-to-bracket};&color(#1E40AF){''入力''};\n+ &tag(API_入力,API_アイテム);\n+ &aname(createEnchantmentAttributesForItem_return);Return: [[EnchantmentAttributes>コード/型#EnchantmentAttributes]]\n+ }}\n+ }}}\n+ ***Desc [#createEnchantmentAttributesForItem_desc]\n+ 指定されたエンチャントレベルで、アイテムのエンチャント属性を設定する\n+ エンチャントテーブルと同じ挙動\n+ ***Args [#createEnchantmentAttributesForItem_args]\n+ > &clipboard{api.createEnchantmentAttributesForItem(itemName, enchantmentLevel);};\n+ |順番|必須|引数名|説明|>|型|h\n+ |#1|◯|itemName|エンチャントするアイテムの名前|[[ItemName>コード/型#ItemName]]|アイテム名|\n+ |#2|◯|enchantmentLevel|エンチャントに使用するレベル((このAPIでは抽選を行うだけで、レベルは消費されない。))|[[number>コード/型#number]]|数値|\n+ ***Example1 [#createEnchantmentAttributesForItem_ex1]\n+ > 80Lvのエンチャントをダイヤモンドの剣に施したときの結果例をログ出力。\n+ #code_x{{{\n+ const att = api.createEnchantmentAttributesForItem(\"Diamond Sword\",80);\n+ console.log(JSON.stringify(att,null,\"\\t\"));\n+ }}}\n+ ***Example2 [#createEnchantmentAttributesForItem_ex2]\n+ > 50Lvのエンチャントを施したダイヤモンドの剣を[[giveItem>コード/API関数/giveItem]]を用いてコード実行者に与える。\n+ #code_x{{{\n+ const item = \"Diamond Sword\";\n+ const level = 50;\n+ const enchant = api.createEnchantmentAttributesForItem(item,level);\n+ api.giveItem(myId,item,1,{customAttributes:enchant});\n+ }}}\n+ #navi(コード/API関数);",
+    "isComment": false,
+    "_displayTitle": "コード/API関数/createEnchantmentAttributesForItem",
+    "_isComment": false
+  },
+  {
     "id": "81a3abe8d6",
     "title": "コード/API関数/attemptApplyDamage",
     "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FattemptApplyDamage",
