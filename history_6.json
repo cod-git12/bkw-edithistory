@@ -1,5 +1,15 @@
 [
   {
+    "id": "d55bdff996",
+    "title": "コード/API関数/createEnchantmentAttributesForItem",
+    "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FcreateEnchantmentAttributesForItem",
+    "timestamp": "2026/12/27 14:22:25",
+    "diff": "- &aname(createEnchantmentAttributesForItem_return);Return: [[EnchantmentAttributes>コード/型#EnchantmentAttributes]]\n+ &aname(createEnchantmentAttributesForItem_retu);Return: [[EnchantmentAttributes>コード/型#EnchantmentAttributes]]",
+    "isComment": false,
+    "_displayTitle": "コード/API関数/createEnchantmentAttributesForItem",
+    "_isComment": false
+  },
+  {
     "id": "8bae6110a1",
     "title": "コード/API関数/createEnchantmentAttributesForItem",
     "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FcreateEnchantmentAttributesForItem",
