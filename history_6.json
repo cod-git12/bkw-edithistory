@@ -1,5 +1,15 @@
 [
   {
+    "id": "1f3e83362a",
+    "title": "コード/API関数/killLifeform",
+    "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FkillLifeform",
+    "timestamp": "2026/12/27 16:57:03",
+    "diff": "+ #navi(コード/API関数);\n+ #style(width:90%;align-items: left;display:flex;margin:0 auto;justify-content:left;gap:20px;background-color:#DCFCE7;padding:0px 20px;border-radius:10px;){{{\n+ #style(width:320px;text-align:center;){{\n+ &size(15){&aname(killLifeform){''killLifeform''};};&br;生命体殺害\n+ &fa(lg){gun}; &fa(lg){person-falling-burst}; &fa(lg){heart-circle-xmark};\n+ }}\n+ #style(width:500px;){{\n+ &aname(killLifeform_type);Type: &fa(color=#38A169,lg){arrow-right-from-bracket};&color(#2F855A){''出力''};\n+ &tag(API_出力,API_生命体,API_体力);\n+ &aname(killLifeform_return);Return: なし\n+ }}\n+ }}}\n+ ***Desc [#killLifeform_desc]\n+ 生命体を殺す\n+ ***Args [#killLifeform_args]\n+ > &clipboard{api.killLifeform(lifeformId, whoKilled?);};\n+ |順番|必須|引数名|説明|>|型|h\n+ |#1|◯|lifeformId|殺害対象の生命体ID|[[LifeformId>コード/型#LifeformId]]|生命体のID|\n+ |#2|✕|whoKilled|任意。誰が殺したか。&br;加害者がいない場合はnullではなく省略を|[[LifeformId>コード/型#LifeformId]]&br; &#124; { lifeformId:[[LifeformId>コード/型#LifeformId]]; withItem: [[string>コード/型#string]] }||\n+ ***Example1 [#killLifeform_ex1]\n+ > ロビー内のモブ1体をコードブロック実行者が殺害したようにする。\n+ #code_x{{{\n+ const mId = api.getMobIds()[0];\n+ if(mId) {\n+ api.killLifeform(mId,myId);\n+ }else {\n+ console.log(\"No mobs.\");\n+ }\n+ }}}\n+ #navi(コード/API関数);",
+    "isComment": false,
+    "_displayTitle": "コード/API関数/killLifeform",
+    "_isComment": false
+  },
+  {
     "id": "2b716406c7",
     "title": "コード/API関数/forceRespawn",
     "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FforceRespawn",
