@@ -1,5 +1,15 @@
 [
   {
+    "id": "2b716406c7",
+    "title": "コード/API関数/forceRespawn",
+    "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FforceRespawn",
+    "timestamp": "2026/12/27 16:48:22",
+    "diff": "+ #navi(コード/API関数);\n+ #style(width:90%;align-items: left;display:flex;margin:0 auto;justify-content:left;gap:20px;background-color:#DCFCE7;padding:0px 20px;border-radius:10px;){{{\n+ #style(width:320px;text-align:center;){{\n+ &size(15){&aname(forceRespawn){''forceRespawn''};};&br;強制リスポーン\n+ &fa(lg){person-circle-plus}; &fa(lg){person-rays}; &fa(lg){heart-circle-check};\n+ }}\n+ #style(width:500px;){{\n+ &aname(forceRespawn_type);Type: &fa(color=#38A169,lg){arrow-right-from-bracket};&color(#2F855A){''出力''};\n+ &tag(API_出力,API_プレイヤー,API_体力);\n+ &aname(forceRespawn_return);Return: なし\n+ }}\n+ }}}\n+ ***Desc [#forceRespawn_desc]\n+ プレイヤーを静止した状態で強制的にリスポーンさせる((生存中は効果なし))\n+ ***Args [#forceRespawn_args]\n+ > &clipboard{api.forceRespawn(playerId, respawnPos?);};\n+ |順番|必須|引数名|説明|>|型|h\n+ |#1|◯|playerId|リスポーン対象のプレイヤー|[[PlayerId>コード/型#PlayerId]]|プレイヤーのId|\n+ |#2|✕|respawnPos|リスポーン地点|[[Pos>コード/型#Pos]]((原文ではnumber[]ですが、ここでは座標を指すのでPosのほうがより適します。))|座標|\n+ ***Example1 [#forceRespawn_ex1]\n+ > リスポーン対象を[[getPlayerId>コード/API関数/getPlayerId]]を用いて名前から指定、リスポーンを試みる。\n+ #code_x{{{\n+ const respawnTargetName = \"Ryokuryusei_\";\n+ const respawnTargetPId = api.getPlayerId(respawnTargetName);\n+ if(respawnTargetPId) {\n+ api.forceRespawn(respawnTargetPId,thisPos);\n+ console.log(\"Respawned\");\n+ }else {\n+ console.log(\"Cannnot find a player to respawn.\");\n+ }\n+ }}}\n+ #navi(コード/API関数);",
+    "isComment": false,
+    "_displayTitle": "コード/API関数/forceRespawn",
+    "_isComment": false
+  },
+  {
     "id": "d55bdff996",
     "title": "コード/API関数/createEnchantmentAttributesForItem",
     "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FcreateEnchantmentAttributesForItem",
