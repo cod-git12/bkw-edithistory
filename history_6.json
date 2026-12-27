@@ -1,5 +1,15 @@
 [
   {
+    "id": "988ad84444",
+    "title": "コード/型",
+    "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2F%E5%9E%8B",
+    "timestamp": "2026/12/27 11:46:51",
+    "diff": "+ : &aname(PlayerDbId){PlayerDbId}; | プレイヤーのデータベースID&br;退出しているときでも使える固定値",
+    "isComment": false,
+    "_displayTitle": "コード/型",
+    "_isComment": false
+  },
+  {
     "id": "3c3a69413a",
     "title": "ゲームモード/ワンブロック",
     "url": "https://bloxd.wikiru.jp/?%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%A2%E3%83%BC%E3%83%89%2F%E3%83%AF%E3%83%B3%E3%83%96%E3%83%AD%E3%83%83%E3%82%AF",
