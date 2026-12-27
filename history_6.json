@@ -1,5 +1,15 @@
 [
   {
+    "id": "d2e42a30d3",
+    "title": "コード/API関数/forceRespawn",
+    "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FforceRespawn",
+    "timestamp": "2026/12/27 17:07:34",
+    "diff": "- console.log(\"Cannnot find a player to respawn.\");\n+ console.log(\"Cannot find a player to respawn.\");",
+    "isComment": false,
+    "_displayTitle": "コード/API関数/forceRespawn",
+    "_isComment": false
+  },
+  {
     "id": "f72bb95c6b",
     "title": "コード/API関数/clearKillstreak",
     "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FclearKillstreak",
