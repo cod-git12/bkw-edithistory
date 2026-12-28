@@ -1,5 +1,15 @@
 [
   {
+    "id": "3ae38c0549",
+    "title": "コード/API関数/sendFlyingMiddleMessage",
+    "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FsendFlyingMiddleMessage",
+    "timestamp": "2026/12/28 16:07:47",
+    "diff": "+ #navi(コード/API関数);\n+ #style(width:90%;align-items: left;display:flex;margin:0 auto;justify-content:left;gap:20px;background-color:#DCFCE7;padding:0px 20px;border-radius:10px;){{{\n+ #style(width:320px;text-align:center;){{\n+ &size(15){&aname(sendFlyingMiddleMessage){''sendFlyingMiddleMessage''};};&br;飛行中央メッセージ送信\n+ &fa(lg){plane}; &fa(lg){location-arrow}; &fa(lg){user};\n+ }}\n+ #style(width:500px;){{\n+ &aname(sendFlyingMiddleMessage_type);Type: &fa(color=#38A169,lg){arrow-right-from-bracket};&color(#2F855A){''出力''};\n+ &tag(API_出力,API_プレイヤー,API_メッセージ,API_ 演出);\n+ &aname(sendFlyingMiddleMessage_return);Return: なし\n+ }}\n+ }}}\n+ ***Desc [#sendFlyingMiddleMessage_desc]\n+ 特定のプレイヤーの画面の中央に、飛ぶメッセージを送信\n+ \"+N XP\" というメッセージが、画面に表示されるよりも早く到着した場合、それらは1つにまとめられる(\"+3 XP\"が2回届くと\"+6 XP\"が表示される)\n+ 最大で同時に表示されるのは6つ\n+ ***Args [#sendFlyingMiddleMessage_args]\n+ > &clipboard{api.sendFlyingMiddleMessage(playerId, message, distanceFromAction, lifetimeMs?);};\n+ |順番|必須|引数名|説明|>|型|h\n+ |#1|◯|playerId|送信先のプレイヤーID|[[PlayerId>コード/型#PlayerId]]|プレイヤーのID|\n+ |#2|◯|message|メッセージの内容&br;CustomTextStylingが利用可能|[[string>コード/型#string]] &#124; [[CustomTextStyling>コード/型#CustomTextStyling]]||\n+ |#3|◯|distanceFromAction|メッセージの表示を引き起こしたアクションからの距離&br;この値がメッセージが画面上を飛ぶかの決定に使われる&br;値が500より小さいと上方向、500で真っ直ぐ右に、500より大きいと下に動く。負の値で動かない。|[[number>コード/型#number]]|数値|\n+ |#4|✕|lifetimeMs|メッセージが表示される時間(ミリ秒)&br;デフォルトは1000ミリ秒|[[number>コード/型#number]]|数値(ミリ秒)|\n+ ***Example1 [#sendFlyingMiddleMessage_ex1]\n+ > \"+N XP\"というメッセージがまとめられる例。\n+ \"+3 XP\"と\"+6 XP\"と2つ送信される。\n+ &attachref(./combined_flyingMiddleMessage.png,,200x);\n+ #code_x{{{\n+ for(let i =0; i <3; i++) {\n+ api.sendFlyingMiddleMessage(myId,\"+3 XP\",200);\n+ }\n+ }}}\n+ ***Example2 [#sendFlyingMiddleMessage_ex2]\n+ > Bでショップを開くというメッセージを2秒表示する。\n+ #code_x{{{\n+ api.sendFlyingMiddleMessage(myId,[{type:\"StyledKeyBinding\",action:\"OpenShop\"},{str:\" to Open Shop\"}],200,2000);\n+ }}}\n+ #navi(コード/API関数);",
+    "isComment": false,
+    "_displayTitle": "コード/API関数/sendFlyingMiddleMessage",
+    "_isComment": false
+  },
+  {
     "id": "c901e4f0aa",
     "title": "コード/API関数/sendMessage",
     "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FsendMessage",
