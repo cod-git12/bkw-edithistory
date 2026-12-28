@@ -1,5 +1,15 @@
 [
   {
+    "id": "61480b0ab8",
+    "title": "コード/API関数/sendFlyingMiddleMessage",
+    "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FsendFlyingMiddleMessage",
+    "timestamp": "2026/12/28 16:08:25",
+    "diff": "- |#3|◯|distanceFromAction|メッセージの表示を引き起こしたアクションからの距離&br;この値がメッセージが画面上を飛ぶかの決定に使われる&br;値が500より小さいと上方向、500で真っ直ぐ右に、500より大きいと下に動く。負の値で動かない。|[[number>コード/型#number]]|数値|\n+ |#3|◯|distanceFromAction|メッセージの表示を引き起こしたアクションからの距離&br;この値がメッセージが画面上を飛ぶかの決定に使われる&br;値が500より小さいと上方向、500で真っ直ぐ右に、&br;500より大きいと下に動く。負の値で動かない。|[[number>コード/型#number]]|数値|",
+    "isComment": false,
+    "_displayTitle": "コード/API関数/sendFlyingMiddleMessage",
+    "_isComment": false
+  },
+  {
     "id": "3ae38c0549",
     "title": "コード/API関数/sendFlyingMiddleMessage",
     "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FsendFlyingMiddleMessage",
