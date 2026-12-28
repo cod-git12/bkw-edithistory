@@ -1,5 +1,15 @@
 [
   {
+    "id": "c901e4f0aa",
+    "title": "コード/API関数/sendMessage",
+    "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FsendMessage",
+    "timestamp": "2026/12/28 15:13:38",
+    "diff": "+ #navi(コード/API関数);\n+ #style(width:90%;align-items: left;display:flex;margin:0 auto;justify-content:left;gap:20px;background-color:#DCFCE7;padding:0px 20px;border-radius:10px;){{{\n+ #style(width:320px;text-align:center;){{\n+ &size(15){&aname(sendMessage){''sendMessage''};};&br;メッセージ送信\n+ &fa(lg){message}; &fa(lg){paper-plane}; &fa(lg){user};\n+ }}\n+ #style(width:500px;){{\n+ &aname(sendMessage_type);Type: &fa(color=#38A169,lg){arrow-right-from-bracket};&color(#2F855A){''出力''};\n+ &tag(API_出力,API_プレイヤー,API_メッセージ,API_ 演出);\n+ &aname(sendMessage_return);Return: なし\n+ }}\n+ }}}\n+ ***Desc [#sendMessage_desc]\n+ 特定のプレイヤーにメッセージを送信\n+ ***Args [#sendMessage_args]\n+ > &clipboard{api.sendMessage(playerId, message, style?);};\n+ |順番|必須|引数名|説明|>|型|h\n+ |#1|◯|playerId|送信先のプレイヤーID|[[PlayerId>コード/型#PlayerId]]|プレイヤーのID|\n+ |#2|◯|message|メッセージの内容&br;CustomTextStylingが利用可能|[[string>コード/型#string]] &#124; [[CustomTextStyling>コード/型#CustomTextStyling]]||\n+ |#3|✕|style|任意のスタイル引数&br;メッセージの色や大きさなどの値を設定可能&br;messageで文字列ではなくCustomTextStylingを使用した場合、これは無視される|{ fontWeight?: [[number>コード/型#number]] &#124; [[string>コード/型#string]]; color?: [[string>コード/型#string]]; colour?: [[string>コード/型#string]] }||\n+ ***Example1 [#sendMessage_ex1]\n+ > シンプルな調子を伺うメッセージ。\n+ 「How are you?」と少し太めの白色のテキストがチャット欄に送信される。\n+ #code_x{{{\n+ api.sendMessage(myId,\"How are you?\",{fontWeight:\"500\",color:\"white\"});\n+ }}}\n+ ***Example2 [#sendMessage_ex2]\n+ > CustomTextStylingを最大限活用する例。\n+ [[getInventoryFreeSlotCount>コード/API関数/getInventoryFreeSlotCount]]を用いて空き状況を確認している。\n+ #code_x{{{\n+ api.sendMessage(myId,[\n+ {icon:\"backpack\",style:{color:\"rgb(200,240,210)\",fontSize:\"20px\",opacity:0.8}},{str:\"Inventory Info\",style:{color:\"#FAEDCD\",fontWeight:\"750\",fontSize:\"20px\",fontStyle:\"oblique 18deg\",opacity:0.5}},\"\\n\",\n+ \"\\t\",{str:\"Your Inventory usage: \",style:{color:\"pink\"}},{type:\"ProgressBar\",progress:api.getInventoryFreeSlotCount(myId)/46,colours:[\"#FF9F1C\", \"#FF4D4D\", \"#D90429\"],backgroundColour: \"#2B1618\",width:\"50px\",height:\"1em\"},\"\\n\",\n+ \"\\t\",{str:\"You can open inventory with \"},{type:\"StyledKeyBinding\",action:\"OpenInventory\",style:{color:\"lime\",fontSize:\"16px\",fontStyle:\"italic\",opacity:0.7}},{str:\" key and reduce items.\"},\"\\n\",\n+ {str:\"by\"},{entityName:\"Inventory Manager\",ranks:[\"creatorLevel3\"],style:{color:\"orange\"}},\n+ ]);\n+ }}}\n+ #navi(コード/API関数);",
+    "isComment": false,
+    "_displayTitle": "コード/API関数/sendMessage",
+    "_isComment": false
+  },
+  {
     "id": "54211b073f",
     "title": "RecentDeleted",
     "url": "https://bloxd.wikiru.jp/?RecentDeleted",
