@@ -1,5 +1,15 @@
 [
   {
+    "id": "4ce360887c",
+    "title": "コード/API関数/getPlayerPartyWhenJoined",
+    "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FgetPlayerPartyWhenJoined",
+    "timestamp": "2026/12/29 12:41:37",
+    "diff": "- &aname(getPlayerPartyWhenJoined_return);Return: [[partyInfo>#getPlayerPartyWhenJoined_types_partyInfo]]((都合上wiki独自に作成した型です。)) | [[null>コード/型#null]]\n+ &aname(getPlayerPartyWhenJoined_return);Return: [[PartyInfo>#PartyInfo]]((都合上wiki独自に作成した型です。)) | [[null>コード/型#null]]\n+ ***Types [#getPlayerPartyWhenJoined_types]\n+ : &aname(PartyInfo);PartyInfo((都合上wiki独自に作成した型です。)) | パーティーの情報&br;{ partyCode: [[string>コード/型#string]]; playerDbIds: [[PlayerDbId>コード/型#PlayerDbId]][] }\n- ***Types [#getPlayerPartyWhenJoined_types]\n- : &aname(getPlayerPartyWhenJoined_types_partyInfo);partyInfo((都合上wiki独自に作成した型です。)) | パーティーの情報&br;{ partyCode: string; playerDbIds: PlayerDbId[] }",
+    "isComment": false,
+    "_displayTitle": "コード/API関数/getPlayerPartyWhenJoined",
+    "_isComment": false
+  },
+  {
     "id": "3496d5974f",
     "title": "ゲームモード",
     "url": "https://bloxd.wikiru.jp/?%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%A2%E3%83%BC%E3%83%89",
