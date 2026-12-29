@@ -1,5 +1,15 @@
 [
   {
+    "id": "90043fefd3",
+    "title": "コード/API関数/setClientOption",
+    "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FsetClientOption",
+    "timestamp": "2026/12/29 12:56:30",
+    "diff": "+ ***Types [#setClientOption_types]\n+ : &aname(ClientOptions);ClientOptions |\n+ airAccScale\n+ > 型: [[number>コード/型#number]] デフォルト: 1\n+ 空中のプレイヤーへの加速度((操作の受け付けやすさ))の値。\n+ どうしても必要な場合のみ変更。&br;[[ロケットオビー>ゲームモード/ロケットオビー]]では0.25。\n+ プレイヤーはデフォルトのbloxdの移動挙動や速さに慣れているため、異なる操作感覚が求められるとゲームから離れてしまう可能性がある。\n+ 代わりに[[api.applyEffect>コード/API関数/applyEffect]]を用いて、移動速度上昇や鈍化などの[[効果]]を適用することが推奨される。\n+ <\n+ airFrictionScale\n+ > 型:",
+    "isComment": false,
+    "_displayTitle": "コード/API関数/setClientOption",
+    "_isComment": false
+  },
+  {
     "id": "4ce360887c",
     "title": "コード/API関数/getPlayerPartyWhenJoined",
     "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FgetPlayerPartyWhenJoined",
