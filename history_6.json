@@ -1,5 +1,15 @@
 [
   {
+    "id": "3c78f28a99",
+    "title": "コード/API関数/setClientOption",
+    "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FsetClientOption",
+    "timestamp": "2026/12/31 21:14:48",
+    "diff": "- ジャンプボタン押しながら空中にいる間、垂直速度が maxUpSpeed (ブロック/秒、-20から20) に近づくまで、上向きの力 force (ブロック/秒、0から45、重力は {@link ClientOptions.gravityMultiplier} の20倍)が作用する\n+ ジャンプボタン押しながら空中にいる間、垂直速度が maxUpSpeed (ブロック/秒、-20から20) に近づくまで、上向きの力 force (ブロック/秒、0から45、重力はgravityMultiplierの20倍)が作用する\n- ジャンプとは別物で、{@link ClientOptions.jumpAmount} が0でもこの効果は続く\n+ ジャンプとは別物で、jumpAmountが0でもこの効果は続く\n+ <",
+    "isComment": false,
+    "_displayTitle": "コード/API関数/setClientOption",
+    "_isComment": false
+  },
+  {
     "id": "9b593a1978",
     "title": "コード/API関数/setClientOption",
     "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FsetClientOption",
