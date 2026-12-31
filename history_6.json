@@ -1,5 +1,15 @@
 [
   {
+    "id": "8afd9cea86",
+    "title": "コード/API関数/setClientOption",
+    "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FsetClientOption",
+    "timestamp": "2026/12/31 20:04:40",
+    "diff": "- プレイヤーが持っているジャンプ力\n+ プレイヤーが持っているジャンプ力\n- 空中ジャンプの回数\n+ 空中ジャンプの回数\n- バニーホッピング時の最大%%ジャンプ高度%%速度((公式文章では高度、heightだが実際は速さが変わる))倍率\n+ バニーホッピング時の最大%%ジャンプ高度%%速度((公式文章では高度、heightだが実際は速さが変わる))倍率\n- BGM(バックグラウンドで再生される楽曲トラック)\n+ BGM(バックグラウンドで再生される楽曲トラック)\n- BGMの音量\n+ BGMの音量\n- クライアント((プレイヤー側、サーバー側でない方))のFPS((frames per second、1秒間あたりのフレーム数。多いほど1秒あたりに何度も描画されていることとなり、より滑らかな映像になる。))がスカイボックス読込み時に低下するため、\"default\"以外のスカイボックスの使用は推奨されない\n+ クライアント((プレイヤー側、サーバー側でない方))のFPS((frames per second、1秒間あたりのフレーム数。多いほど1秒あたりに何度も描画されていることとなり、より滑らかな映像になる。))がスカイボックス読込み時に低下するため、\"default\"以外のスカイボックスの使用は推奨されない",
+    "isComment": false,
+    "_displayTitle": "コード/API関数/setClientOption",
+    "_isComment": false
+  },
+  {
     "id": "ccc1fa7d37",
     "title": "コード/API関数/setClientOption",
     "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FsetClientOption",
