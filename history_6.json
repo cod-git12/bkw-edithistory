@@ -1,5 +1,15 @@
 [
   {
+    "id": "5eea740bd0",
+    "title": "コード/型",
+    "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2F%E5%9E%8B",
+    "timestamp": "2026/12/31 19:49:41",
+    "diff": "+ : &aname(Vec3){Vec3}; | 3次元空間の位置・方向・速度・力&br;[number,number,number]\n- JS共通\n+ JS共通(組み込み)",
+    "isComment": false,
+    "_displayTitle": "コード/型",
+    "_isComment": false
+  },
+  {
     "id": "f2be050ada",
     "title": "コード/API関数/attemptApplyDamage",
     "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FattemptApplyDamage",
