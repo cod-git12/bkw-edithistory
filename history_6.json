@@ -1,5 +1,15 @@
 [
   {
+    "id": "9b593a1978",
+    "title": "コード/API関数/setClientOption",
+    "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FsetClientOption",
+    "timestamp": "2026/12/31 21:14:04",
+    "diff": "+ blockReach\n+ > 型: [[number>コード/型#number]] デフォルト: 6\n+ プレイヤーが目から何ブロック離れた場所までブロックを破壊、設置、使用できるか\n+ 0から20の値\n+ <\n+ ezTowering\n+ > 型: [[boolean>コード/型#boolean]] デフォルト: true\n+ タワーアシスト。\n+ 動いていないプレイヤーは自分の1つ下、自分の足元にブロックを置ける。\n+ ジャンプして足がブロックの上を通過するときに配置される。\n+ ジャンプできないプレイヤー(飛行中、ジャンプ不可、飛行可能)はezToweringGrowMsかけてブロックが育ち、その上に持ち上げられる。\n+ ezBridgingで配置可能なブロックのみが使用可能\n+ <\n+ ezToweringGrowMs\n+ > 型: [[number>コード/型#number]] デフォルト: null\n+ ジャンプできないプレイヤー(飛行中、ジャンプ不可、飛行可能)のezToweringで設置されたブロックの成長にかかる時間。\n+ ジャンプできるプレイヤーは代わりにジャンプする。\n+ 0で即座に設置される。\n+ nullでデフォルト値(サバイバルモードなどでは900ミリ秒、クリエイティブモードでは即座に)。\n+ <\n+ jumpHoldThrust\n+ > 型: { maxUpSpeed: number; force: number; } デフォルト: null\n+ ジェットパック式の浮上\n+ ジャンプボタン押しながら空中にいる間、垂直速度が maxUpSpeed (ブロック/秒、-20から20) に近づくまで、上向きの力 force (ブロック/秒、0から45、重力は {@link ClientOptions.gravityMultiplier} の20倍)が作用する\n+ 負の値は落下速度を遅くする\n+ forceが重力を上回る場合、プレイヤーはmaxUpSpeed - gravity / force 程度の速度で上昇する&br;{ maxUpSpeed: 8, force: 36 }では約7.4ブロック/秒で上昇\n+ 上回らない場合、重力が弱まる。maxUpSpeedには到達せず、落下速度は加速し続ける\n+ maxUpSpeedが負の値の場合、代わりに落下が遅くなる&br;{ maxUpSpeed: -3, force: 36 }では約3.6 ブロック/秒で滑空\n+ 地面上、水中、はしごや登れる壁、クモの巣の中、乗り物内、グライダーやその他所持の乗り物が選択されている場合、効果なし\n+ ジャンプとは別物で、{@link ClientOptions.jumpAmount} が0でもこの効果は続く\n+ ノックバック中も効果が続くため、ジャンプを保持することで攻撃を和らげたり距離を伸ばしたりできる。\n+ nullでオフ",
+    "isComment": false,
+    "_displayTitle": "コード/API関数/setClientOption",
+    "_isComment": false
+  },
+  {
     "id": "8afd9cea86",
     "title": "コード/API関数/setClientOption",
     "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FsetClientOption",
