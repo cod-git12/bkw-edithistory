@@ -1,5 +1,15 @@
 [
   {
+    "id": "3793ed82b2",
+    "title": "コード/API関数/setClientOption",
+    "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FsetClientOption",
+    "timestamp": "2026/12/31 19:55:47",
+    "diff": "- : &aname(ClientOptions);ClientOptions |\n+ : &aname(ClientOptions){ClientOptions}; |\n+ jumpAmount\n+ > 型: [[number>コード/型#number]] デフォルト: 8\n+ プレイヤーが持っているジャンプ力\n+ <\n+ airJumpCount\n+ > 型: [[number>コード/型#number]] デフォルト: 0\n+ 空中ジャンプの回数\n+ <\n+ bunnyhopMaxMultiplier\n+ > 型: [[number>コード/型#number]] デフォルト: 1.3\n+ バニーホッピング時の最大%%ジャンプ高度%%速度((公式文章では高度、heightだが実際は速さが変わる))倍率\n+ <\n+ music\n+ > 型: Song((bloxdに収録されている曲のいずれか、[[https://bloxdjapan.miraheze.org/wiki/サウンド/視聴ページ]]などを参照)) デフォルト: null\n+ BGM(バックグラウンドで再生される楽曲トラック)\n+ <\n+ musicVolumeLevel\n+ > 型: [[number>コード/型#number]] デフォルト: 0.6\n+ BGMの音量\n+ <\n+ skyBox\n+ > 型: string((既存のスカイボックス名、[[テクスチャパック>skyBoxesList]]を参照)) &#124; [[EarthSkyBox>#EarthSkyBox]] デフォルト: \"default\"\n+ クライアント((プレイヤー側、サーバー側でない方))のFPS((frames per second、1秒間あたりのフレーム数。多いほど1秒あたりに何度も描画されていることとなり、より滑らかな映像になる。))がスカイボックス読込み時に低下するため、\"default\"以外のスカイボックスの使用は推奨されない\n+ <\n+ : &aname(EarthSkyBox){EarthSkyBox}; |\n+ 地球のスカイボックス\n+ コードでカスタムされたスカイボックス\n+ 以下のキーと値を持つ\n+ |キー|説明|型|デフォルト値(推定)|h\n+ |type||>|\"earth\"|\n+ |inclination|太陽の傾き、沈み/昇り具合&br;ラジアン指定、2ラジアンで1周|number|1.8|\n+ |turbidity|スカイボックスの濁り、霞み&br;値が大きいほどどんよりとした彩度の低い空になる|number|6|\n+ |infiniteDistance|'''不明、未検証'''|boolean||\n+ |luminance|輝度=光の多さ&br;値が大きいほど空が濃ゆくなる|number|0.1||\n+ |rayleigh|レイリー散乱(大気中の分子による光散乱、とくに青空の深さ)の強さ|number|2|\n+ |mieCoefficient||ミー散乱係数&br;太陽周りの光のにじみの量|number|0.005|\n+ |mieDirectionalG|ミー散乱理論に基づくヘイズ粒子の量&br;値が大きいほど太陽の近くに光のにじみが集まる|number|0.8|\n+ |distance|アクティブシーンカメラから太陽までの距離&br;'''詳細不明'''|number||\n+ |sunPosition|useSunPositionがtrueのとき、inclinationとazimuthを無視した太陽の位置|Vec3||\n+ |useSunPosition|sunPositionで太陽の位置を指定するかどうか|boolean|false|\n+ |xCameraOffset|カメラ基準位置のX軸オフセット|number|0|\n+ |yCameraOffset|カメラ基準位置のY軸オフセット|number|0|\n+ |zCameraOffset|カメラ基準位置のZ軸オフセット|number|0|\n+ |up|空が「上」とみなす方向&br;inclinationでの軌道は変わらない|Vec3|[0,1,0]|\n+ |dithering|空にディザ処理(低い解像度でも自然に見せるためあえて微小なノイズや規則的なパターンを混ぜる処理)を施し、目立つ縞模様を軽減するか&br;'''詳細効果不明'''|boolean||\n+ |azimuth|太陽の方角/方位角|number|0.55|\n+ |vertexTint|頂点カラー((この意味は不明だが、空全体の色が変わる))に強く色付けされる色RGB&br;デフォルトのスカイモデルではない (babylonjsのデフォルトでないことを指していると考えられる)|Vec3((RGBカラーコードでの指定))||",
+    "isComment": false,
+    "_displayTitle": "コード/API関数/setClientOption",
+    "_isComment": false
+  },
+  {
     "id": "5eea740bd0",
     "title": "コード/型",
     "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2F%E5%9E%8B",
