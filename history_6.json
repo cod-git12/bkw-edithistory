@@ -1,5 +1,15 @@
 [
   {
+    "id": "0b401a46a6",
+    "title": "コード/API関数/setClientOption",
+    "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FsetClientOption",
+    "timestamp": "2027/1/1 21:24:00",
+    "diff": "+ predictDroppedItems\n+ > 型: boolean デフォルト: false\n+ プレイヤーがドロップしたアイテムや、破壊したブロックからドロップしたアイテムは、後ほど往復処理が行われるのではなく、サーバーが移動させる((プレイヤーにアイテムは追従し、回収される。))通りに画面上に即座に表示され、移動する。\n+ ただし、これは [[onPlayerDropItemおよびonPlayerChangeBlock>コード/コールバック]]でドロップ処理が変更されないゲームに限る。&br;ゲームによってドロップが阻止されたり置き換えられたりした場合は、そのドロップが一時的に表示される。\n+ <\n+ playerZoom\n+ > 型: number デフォルト: 0\n+ プレイヤーの普段のカメラズームレベル\n+ <\n+ zoomOutDistance\n+ > 型: number デフォルト: 3\n+ カメラをズームアウトする距離\n+ Pキーで3人称視点に切り替えたときの最初のズームアウトレベル\n+ <",
+    "isComment": false,
+    "_displayTitle": "コード/API関数/setClientOption",
+    "_isComment": false
+  },
+  {
     "id": "64c5e7f96d",
     "title": "コード/API関数/setClientOption",
     "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FsetClientOption",
