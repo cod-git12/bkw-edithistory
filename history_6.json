@@ -1,5 +1,15 @@
 [
   {
+    "id": "64c5e7f96d",
+    "title": "コード/API関数/setClientOption",
+    "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FsetClientOption",
+    "timestamp": "2027/1/1 19:13:11",
+    "diff": "+ canPickUpItems\n+ > 型: boolean デフォルト: true\n+ プレイヤーにアイテムを拾うことを許可するかどうか\n+ <",
+    "isComment": false,
+    "_displayTitle": "コード/API関数/setClientOption",
+    "_isComment": false
+  },
+  {
     "id": "b6cc81804e",
     "title": "コード/API関数/setClientOption",
     "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FsetClientOption",
