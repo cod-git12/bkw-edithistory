@@ -1,5 +1,15 @@
 [
   {
+    "id": "b6cc81804e",
+    "title": "コード/API関数/setClientOption",
+    "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FsetClientOption",
+    "timestamp": "2027/1/1 18:45:55",
+    "diff": "+ minChunkAddDist\n+ > 型: [number, number] デフォルト: [2,2]\n+ プレイヤーの周囲でチャンクが読み込まれる範囲の最小サイズ\n+ 形式 [水平方向の最小チャンク半径, 垂直向の最小チャンク半径]\n+ 各値は2から4の間で指定\n+ 値を大きくすると低スペック端末でラグが発生しやすくなるため、特に変更する理由がない限り、デフォルトの[2, 2]のままにしておくことが推奨される&br;（例：プレイヤーにドロッパーの底が見えるようにする必要がある場合など）\n+ <\n+ showPlayersInUnloadedChunks\n+ > 型: boolean デフォルト: false\n+ 読み込まれていないチャンク内のプレイヤーを表示するかどうか\n+ <\n+ useInventory\n+ > 型: boolean デフォルト: true\n+ プレイヤーにインベントリの使用(ホットバー、クラフトを含む)を許可するか\n+ <\n+ useFullInventory\n+ > 型: boolean デフォルト: true\n+ 現時点では、インベントリ全体のUIを有効にするだけ\n+ <\n+ inventoryColourOverride\n+ > 型: string デフォルト: null\n+ ホットバー、インベントリ、クラフトパネルの背景色を、hexカラーコード（例：「#682323」）で指定\n+ スロットの色はこれに基づいて決定される\n+ チェストとクラフトステーションは、それぞれ独自の色を維持する\n+ nullでデフォルトの色が使用される\n+ <\n+ highlightedHotbarSlots\n+ > 型: number[] デフォルト: []\n+ プレイヤーの注意を引くために光るホットバースロット（0番目からカウントされる）\n+ チュートリアルでプレイヤーに使用してほしいアイテムなどに使える\n+ 設定なしの場合は [] を指定します。\n+ <\n+ canCraft\n+ > 型: boolean デフォルト: true\n+ プレイヤーにアイテムのクラフトを許可するかどうか\n+ useFullInventoryがtrueであることが必要\n+ <\n+ canFish\n+ > 型: boolean デフォルト: true\n+ プレイヤーにbloxdのデフォルトの釣りを許可するか\n+ QTEでないカスタムの釣りを実装したい場合などにはfalseで無効化できる\n+ <",
+    "isComment": false,
+    "_displayTitle": "コード/API関数/setClientOption",
+    "_isComment": false
+  },
+  {
     "id": "3c78f28a99",
     "title": "コード/API関数/setClientOption",
     "url": "https://bloxd.wikiru.jp/?%E3%82%B3%E3%83%BC%E3%83%89%2FAPI%E9%96%A2%E6%95%B0%2FsetClientOption",
